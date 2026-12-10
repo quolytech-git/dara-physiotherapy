@@ -19,31 +19,31 @@ export const CLINIC_INFO = {
 };
 
 export const ABOUT_STATEMENT =
-  'Dara Physiotherapy is a calm, evidence-led movement studio in Tirana where hands-on spine care meets modern rehabilitation. We listen first, map your biomechanics clearly, and guide every recovery step at your pace.';
+  'Dara Physiotherapy is a calm, evidence-led physiotherapy and chiropractic studio in Tirana where hands-on spinal care meets modern rehabilitation. We listen first, map your posture and biomechanics clearly, and guide every recovery step at your pace.';
 
 export const ABOUT_STATS = [
   { value: '12+', label: 'Years of clinical care' },
   { value: '8,000+', label: 'Patients moving pain-free' },
   { value: '4.9', label: 'Average Google rating' },
-  { value: '6', label: 'Specialist physiotherapists' },
+  { value: '6', label: 'Physio & chiro specialists' },
 ];
 
 export const TREATMENTS = [
   {
     id: '01',
-    slug: 'spine-disc-rehabilitation',
-    title: 'Spine & disc rehabilitation',
+    slug: 'spine-chiropractic-care',
+    title: 'Spine & chiropractic care',
     description:
-      'Targeted manual decompression, core stabilization and gentle mobility for herniated discs and back pain.',
+      'Gentle chiropractic adjustments, spinal decompression and core stability for herniated discs and back pain.',
     time: '45–60 min',
     visits: '4–8 visits',
     image:
-      'https://framerusercontent.com/images/5lQpGeBMqXxFllTgLYIit8SlCII.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1768507423533-b87b62769758?auto=format&fit=crop&w=1000&q=80',
     overview:
-      'Lower back and neck pain rarely need aggressive cracking. We combine gentle spinal mobilization, McKenzie-method decompression, and deep core activation to relieve nerve pressure and restore confident movement.',
+      'Lower back, thoracic, and neck stiffness respond best when joint alignment and muscular stability are treated together. We combine precision chiropractic adjustments with gentle spinal decompression and deep core activation.',
     highlights: [
-      'Segment-by-segment cervical & lumbar assessment',
-      'Non-invasive disc decompression & traction',
+      'Segment-by-segment cervical & lumbar spine assessment',
+      'Gentle chiropractic mobilization & decompression',
       'Targeted deep multifidus & core stability drills',
       'Clear written home-mobility roadmap',
     ],
@@ -57,9 +57,9 @@ export const TREATMENTS = [
     time: '45 min',
     visits: '2–6 visits',
     image:
-      'https://framerusercontent.com/images/ngxTMgYFcWU1gYShjTo1uxgFLg.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1645005512968-0c1fe99f0093?auto=format&fit=crop&w=1000&q=80',
     overview:
-      'When a joint capsule tightens after injury or desk posture, everyday reaching and walking become exhausting. Our therapists use graded Mulligan and Maitland mobilizations to unlock pain-free glide.',
+      'When a joint capsule tightens after injury or desk posture, everyday reaching and walking become exhausting. Our physiotherapists use graded Mulligan and Maitland mobilizations to unlock pain-free glide.',
     highlights: [
       'Pain-free joint glide & capsular stretching',
       'Frozen shoulder & hip impingement protocols',
@@ -76,13 +76,13 @@ export const TREATMENTS = [
     time: '60 min',
     visits: '4–10 visits',
     image:
-      'https://framerusercontent.com/images/930whZpJMRuFW90PS7onL4W6j5Q.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?auto=format&fit=crop&w=1000&q=80',
     overview:
       'Built for athletes and active Tirana runners. We measure left-right force symmetry, load tendons progressively, and guide you safely back to training without re-injury.',
     highlights: [
       'Isometric & eccentric tendon loading plans',
       'Force-plate & hop-symmetry return testing',
-      'Shockwave therapy for stubborn Achilles & patellar pain',
+      'Therapeutic ultrasound & shockwave recovery',
       'Sport-specific agility & deceleration drills',
     ],
   },
@@ -91,13 +91,13 @@ export const TREATMENTS = [
     slug: 'postural-scoliosis-care',
     title: 'Postural & scoliosis care',
     description:
-      '3D-mapped spinal alignment and Schroth-inspired corrective movement for teens and adults.',
+      '3D-mapped spinal alignment and corrective chiropractic movement for teens and adults.',
     time: '6–12 wk',
     visits: 'Weekly',
     image:
-      'https://framerusercontent.com/images/JjxtXffrNi3LTFrWINSVVW7ddQ.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1508387027939-27cccde53673?auto=format&fit=crop&w=1000&q=80',
     overview:
-      'Using radiation-free 3D spinal topography, we visualize your posture in real time and build three-dimensional breathing and lengthening exercises tailored to your exact curve.',
+      'Using radiation-free 3D spinal topography, we visualize your posture in real time and build three-dimensional breathing and lengthening exercises tailored to your exact spinal curve.',
     highlights: [
       '3D radiation-free posture & ribcage mapping',
       'Schroth-inspired asymmetric core strengthening',
@@ -107,16 +107,16 @@ export const TREATMENTS = [
   },
   {
     id: '05',
-    slug: 'dry-needling-myofascial',
-    title: 'Dry needling & myofascial release',
+    slug: 'myofascial-trigger-release',
+    title: 'Myofascial & trigger release',
     description:
-      'Precision trigger-point release to quiet chronic muscle knots, sciatica tension and neck headaches.',
+      'Precision deep-tissue release and dry needling to quiet chronic muscle knots and sciatica tension.',
     time: '30–45 min',
     visits: '2–4 visits',
     image:
-      'https://framerusercontent.com/images/Rb1VTJIqo3C7m2wDFqSa2szbWg.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1699523229208-be1e1dd9252d?auto=format&fit=crop&w=1000&q=80',
     overview:
-      'Stubborn myofascial trigger points can refer pain down the arm or leg. Fine, sterile filament needles paired with gentle soft-tissue release reset muscle tone within minutes.',
+      'Stubborn myofascial trigger points can refer pain down the arm or leg. Targeted soft-tissue decompression and sterile filament release reset muscle tone within minutes.',
     highlights: [
       'Targeted trigger-point & fascial decompression',
       'Relief for tension headaches & piriformis tightness',
@@ -133,7 +133,7 @@ export const TREATMENTS = [
     time: '8–16 wk',
     visits: '2x weekly',
     image:
-      'https://framerusercontent.com/images/1HErVjpSewe9iNEyUeAb9EH3gs.webp?scale-down-to=1024&width=1200&height=1200',
+      'https://images.unsplash.com/photo-1770012905139-713758ded6ec?auto=format&fit=crop&w=1000&q=80',
     overview:
       'From week-one swelling control and scar mobilization to full strength restoration, we coordinate closely with your orthopedic surgeon to hit every milestone safely.',
     highlights: [
@@ -148,26 +148,28 @@ export const TREATMENTS = [
 export const SERVICES = [
   {
     id: '01',
-    slug: 'spine-back-care',
-    title: 'Spine & back care',
-    description: 'Evidence-led relief for lumbar discs, sciatica and neck stiffness.',
+    slug: 'chiropractic-spine-care',
+    title: 'Chiropractic & spine care',
+    description:
+      'Precision spinal adjustments and relief for lumbar discs, sciatica and neck stiffness.',
     image:
-      'https://framerusercontent.com/images/iOv1mOWbVyEWSILNfs8qo0xVI.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1540205895360-4ad4cffb3aa8?auto=format&fit=crop&w=1000&q=80',
     details:
-      'Comprehensive spinal assessment, gentle manual decompression, posture retraining, and deep core stabilization for lasting back health.',
+      'Comprehensive spinal assessment, gentle chiropractic adjustments, manual decompression, posture retraining, and deep core stabilization.',
     highlights: [
       'Herniated & bulging disc care',
       'Sciatica & nerve root relief',
-      'Cervical headaches & desk neck',
+      'Cervical adjustments & desk neck',
     ],
   },
   {
     id: '02',
     slug: 'pediatric-posture',
     title: 'Pediatric & posture care',
-    description: 'Gentle, friendly movement care for growing spines and young athletes.',
+    description:
+      'Gentle, friendly movement care for growing spines and young athletes.',
     image:
-      'https://framerusercontent.com/images/EdyOQLQN9BneMUCLN9FEDCHOY.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1539815208687-a0f05e15d601?auto=format&fit=crop&w=1000&q=80',
     details:
       'Early scoliosis screening, growth-spurt coordination training, and supportive posture habits designed for children and teens.',
     highlights: [
@@ -180,9 +182,10 @@ export const SERVICES = [
     id: '03',
     slug: 'sports-physiotherapy',
     title: 'Sports physiotherapy',
-    description: 'Precision recovery for runners, footballers and active lifestyles.',
+    description:
+      'Precision recovery for runners, footballers and active lifestyles.',
     image:
-      'https://framerusercontent.com/images/f5OBC05UyvrbEKLf4da36WeRc.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1663053822692-f036a147593c?auto=format&fit=crop&w=1000&q=80',
     details:
       'Biomechanical running analysis, ligament rehab, and progressive strength conditioning to get you back to peak performance.',
     highlights: [
@@ -195,9 +198,10 @@ export const SERVICES = [
     id: '04',
     slug: 'orthopedic-rehab',
     title: 'Orthopedic rehabilitation',
-    description: 'Restore strength and smooth motion after fractures or surgery.',
+    description:
+      'Restore strength and smooth motion after fractures or surgery.',
     image:
-      'https://framerusercontent.com/images/wlYiDXNclEDcTn8JJzV88FyvGCE.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1768508236664-3f294aaf7d41?auto=format&fit=crop&w=1000&q=80',
     details:
       'Post-surgical joint mobilization, gait retraining, and progressive resistance programming tailored to your healing timeline.',
     highlights: [
@@ -210,9 +214,10 @@ export const SERVICES = [
     id: '05',
     slug: 'neurological-rehab',
     title: 'Neurological rehab',
-    description: 'Patient, structured balance and motor recovery for nerve conditions.',
+    description:
+      'Patient, structured balance and motor recovery for nerve conditions.',
     image:
-      'https://framerusercontent.com/images/9FdDFxzn61SzZC1VfjjW03gzIhk.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1709880754472-be89c13abc52?auto=format&fit=crop&w=1000&q=80',
     details:
       'Neuroplasticity-focused gait, balance, and functional independence training in a calm, supportive Tirana studio.',
     highlights: [
@@ -224,10 +229,11 @@ export const SERVICES = [
   {
     id: '06',
     slug: 'acute-pain-triage',
-    title: 'Acute pain & triage',
-    description: 'Same-day care for sudden back spasms, locked necks and sprains.',
+    title: 'Acute pain & adjustment',
+    description:
+      'Same-day care for sudden back spasms, locked necks and sprains.',
     image:
-      'https://framerusercontent.com/images/GavMXU09ZwhwODqWiny7UZFiMmA.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1706353399656-210cca727a33?auto=format&fit=crop&w=1000&q=80',
     details:
       'Reserved daily acute slots in Blloku, Tirana so you never have to wait days when sudden back or joint pain strikes.',
     highlights: [
@@ -241,33 +247,33 @@ export const SERVICES = [
 export const TECHNOLOGY_ITEMS = [
   {
     id: 'scanner',
-    tabLabel: '3D spine scan',
-    title: '3D spine & posture scanner',
+    tabLabel: '3D posture plate',
+    title: '3D force & posture mapping',
     description:
-      'No radiation. A fast optical 3D map of your spine curvature, pelvic tilt and shoulder balance.',
+      'No radiation. A fast digital pressure-plate and optical scan of your spinal balance, weight distribution and stability.',
     specs: ['0.2 mm precision', '3 min full scan'],
     image:
-      'https://framerusercontent.com/images/LNILtT70RzAkfoiQtAk925su0w.webp?scale-down-to=1024&width=1254&height=1254',
+      'https://images.unsplash.com/photo-1764314399496-aa49b4e4d127?auto=format&fit=crop&w=1200&q=80',
   },
   {
     id: 'emg',
-    tabLabel: 'Surface EMG',
-    title: 'Surface EMG muscle mapping',
+    tabLabel: 'Digital imaging',
+    title: 'Spinal review & EMG diagnostics',
     description:
-      'Shows which deep stabilizers are under-working and which muscles are over-guarding in real time.',
+      'We walk through your MRI, X-rays, and muscle activation patterns together on screen in plain language.',
     specs: ['Live biofeedback', 'Zero radiation'],
     image:
-      'https://framerusercontent.com/images/gul42OE9J10gzZvBzVyyfmO7lk.webp?scale-down-to=1024&width=1254&height=1254',
+      'https://images.unsplash.com/photo-1758691463000-08b98131daf3?auto=format&fit=crop&w=1200&q=80',
   },
   {
-    id: 'shockwave',
-    tabLabel: 'Shockwave studio',
-    title: 'Focused shockwave & laser',
+    id: 'ultrasound',
+    tabLabel: 'Ultrasound & laser',
+    title: 'Therapeutic ultrasound & laser',
     description:
-      'Accelerates tendon healing and breaks down chronic calcifications without injections or downtime.',
+      'Accelerates deep tendon and ligament repair while calming acute joint inflammation without downtime.',
     specs: ['15 min session', '3–5 sessions avg'],
     image:
-      'https://framerusercontent.com/images/jse52mcI6adFZF119hMTzMZRSEU.webp?scale-down-to=1024&width=1254&height=1254',
+      'https://images.unsplash.com/photo-1772122028843-9139d23af4fb?auto=format&fit=crop&w=1200&q=80',
   },
 ];
 
@@ -275,28 +281,28 @@ export const TEAM_MEMBERS = [
   {
     slug: 'dr-dara-krasniqi',
     name: 'Dr. Dara Krasniqi',
-    role: 'Lead physiotherapist & founder',
+    role: 'Lead physiotherapist & chiropractor',
     rating: '4.9',
     reviews: '412 reviews',
     experience: '15 years of care',
     category: 'Spine & posture',
-    bio: 'Founder of Dara Physiotherapy in Tirana. Specializes in complex lumbar disc recovery, manual spine therapy, and calm, patient-led rehabilitation.',
+    bio: 'Founder of Dara Physiotherapy in Tirana. Specializes in complex lumbar disc recovery, chiropractic spine care, and calm, patient-led rehabilitation.',
     education: 'MSc Orthopedic Physiotherapy · University of Medicine, Tirana',
     image:
-      'https://framerusercontent.com/images/hWzD4k24aXrNMe2rr5v9DKtR2QU.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1659353888906-adb3e0041693?auto=format&fit=crop&w=1000&q=80',
   },
   {
     slug: 'dr-arben-hoxha',
     name: 'Dr. Arben Hoxha',
-    role: 'Sports & orthopedic specialist',
+    role: 'Sports & chiropractic specialist',
     rating: '5.0',
     reviews: '268 reviews',
     experience: '11 years of care',
     category: 'Specialists',
-    bio: 'Former national-team physiotherapist focusing on ACL reconstruction, rotator cuff rehab, and return-to-sport biomechanics.',
+    bio: 'Former national-team physiotherapist and chiropractor focusing on ACL reconstruction, shoulder instability, and return-to-sport biomechanics.',
     education: 'DPT Sports Rehabilitation · Vienna & Tirana',
     image:
-      'https://framerusercontent.com/images/kTuklk8RkJHddUX7x3huze45Ces.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1000&q=80',
   },
   {
     slug: 'dr-elira-basha',
@@ -309,7 +315,7 @@ export const TEAM_MEMBERS = [
     bio: 'Certified in Schroth-based scoliosis therapy and gentle pediatric movement care for children, teens, and expectant mothers.',
     education: 'BSc & MSc Physiotherapy · Tirana',
     image:
-      'https://framerusercontent.com/images/FukrI4VlFK8k3bvvf7fIBRXtYwk.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1000&q=80',
   },
   {
     slug: 'dr-gentian-leka',
@@ -322,7 +328,7 @@ export const TEAM_MEMBERS = [
     bio: 'Guides patients through post-operative spine and joint recovery, balance retraining, and dry needling for chronic myofascial pain.',
     education: 'MSc Neuro-Musculoskeletal Rehab · Bologna',
     image:
-      'https://framerusercontent.com/images/va5NMr91NUYeP4FV1n2BNzBzGc.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1000&q=80',
   },
 ];
 
@@ -331,17 +337,17 @@ export const FIRST_VISIT_STEPS = [
     step: '01',
     title: 'A calm conversation',
     description:
-      'A unhurried chat about your pain history, daily routine, and what moving freely means to you.',
+      'An unhurried chat about your pain history, daily routine, and what moving freely means to you.',
   },
   {
     step: '02',
     title: 'Biomechanical exam',
     description:
-      'Your physiotherapist tests joint range, nerve mobility and muscle balance: the full picture, not a quick guess.',
+      'Your physiotherapist tests joint range, spinal mobility and muscle balance: the full picture, not a quick guess.',
   },
   {
     step: '03',
-    title: '3D spine & posture scan',
+    title: '3D posture & spine scan',
     description:
       'Radiation-free optical mapping of your spine and posture, shown on screen and explained in plain words.',
   },
@@ -349,7 +355,7 @@ export const FIRST_VISIT_STEPS = [
     step: '04',
     title: 'Hands-on relief',
     description:
-      'We begin gentle manual therapy or targeted release right away in your first session.',
+      'We begin gentle chiropractic mobilization or targeted manual release right away in your first session.',
   },
   {
     step: '05',
@@ -361,88 +367,76 @@ export const FIRST_VISIT_STEPS = [
 
 export const RESULTS_CASES = [
   {
-    id: 'lumbar',
-    label: 'Lumbar disc recovery',
-    meta: '6 sessions · 4 weeks · pain-free flexion',
-    beforeImage:
-      'https://framerusercontent.com/images/mXNmICGoNV3ilSP22ZfCl638.webp?width=1585&height=992',
-    afterImage:
-      'https://framerusercontent.com/images/i9te9WQvU7PxGDhOgXEvePRg7U.webp?width=1586&height=992',
-  },
-  {
     id: 'posture',
     label: 'Cervical posture reset',
-    meta: '5 sessions · 3 weeks · +18° neck mobility',
-    beforeImage:
-      'https://framerusercontent.com/images/remDJ6k386KUgQf0LloOfQn3keA.webp?width=1585&height=992',
-    afterImage:
-      'https://framerusercontent.com/images/izapNm3Zp8HpXLuC6PTaeEvQ6ys.webp?width=1586&height=992',
+    meta: '5 sessions · 3 weeks · +22° neck alignment',
+    beforeImage: '/images/posture-neck-before.jpg',
+    afterImage: '/images/posture-neck-after.jpg',
   },
   {
     id: 'scoliosis',
-    label: 'Spine alignment care',
-    meta: '12 sessions · 10 weeks · balanced core',
-    beforeImage:
-      'https://framerusercontent.com/images/dd3LyCGUpjs8miWFv9IftvpNVmw.webp?width=1586&height=992',
-    afterImage:
-      'https://framerusercontent.com/images/cQY5wbBVvJoF2lXmsIBxphA1Gnw.webp?width=1586&height=992',
+    label: 'Upper spine & shoulder balance',
+    meta: '10 sessions · 8 weeks · level scapulae',
+    beforeImage: '/images/posture-back-before.jpg',
+    afterImage: '/images/posture-back-after.jpg',
+  },
+  {
+    id: 'lumbar',
+    label: 'Lumbar plumb-line alignment',
+    meta: '6 sessions · 4 weeks · neutral pelvic tilt',
+    beforeImage: '/images/posture-lumbar-before.jpg',
+    afterImage: '/images/posture-lumbar-after.jpg',
   },
 ];
 
-export const SMILE_TRANSFORMATIONS = [
-  {
-    id: 'lumbar-spine-alignment',
-    title: 'Lumbar Spine Alignment',
-    slug: 'spine-disc-rehabilitation',
-    column: 'left',
-    summary:
-      'Restored neutral lumbar curve and eliminated radiating sciatic tension after 6 weeks of decompression and core stability.',
-    metrics: ['6 weeks', '8 sessions', '0/10 pain'],
-    beforeImage:
-      'https://framerusercontent.com/images/1RlTPp5BiN4IYEi5kKAdRz5oA.png?width=2016&height=939',
-    afterImage:
-      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
-  },
+export const POSTURE_TRANSFORMATIONS = [
   {
     id: 'cervical-posture-reset',
     title: 'Cervical Posture Reset',
     slug: 'manual-joint-therapy',
-    column: 'right',
-    summary:
-      'Corrected forward-head desk posture and relieved chronic tension headaches with thoracic mobilization and deep neck flexor training.',
-    metrics: ['4 weeks', '5 sessions', '+22° rotation'],
-    beforeImage:
-      'https://framerusercontent.com/images/ir15VAhHnqXnzlJRSxec8h4JTFw.png?width=2016&height=939',
-    afterImage:
-      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
-  },
-  {
-    id: 'shoulder-mobility-rehab',
-    title: 'Shoulder Mobility Rehab',
-    slug: 'sports-injury-recovery',
     column: 'left',
     summary:
-      'Full overhead reach restored following rotator cuff tendinopathy using scapular control and progressive eccentric loading.',
-    metrics: ['5 weeks', '6 sessions', '175° flexion'],
-    beforeImage:
-      'https://framerusercontent.com/images/ETxWtz93wqUgcpZTt8AefYtqChY.png?width=2016&height=939',
-    afterImage:
-      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+      'Corrected forward-head desk posture and relieved chronic tension headaches with thoracic chiropractic mobilization and deep neck flexor training.',
+    metrics: ['4 weeks', '5 sessions', '+22° alignment'],
+    beforeImage: '/images/posture-neck-before.jpg',
+    afterImage: '/images/posture-neck-after.jpg',
   },
   {
     id: 'scoliosis-core-balance',
-    title: 'Scoliosis Core Balance',
+    title: 'Thoracic & Shoulder Balance',
     slug: 'postural-scoliosis-care',
     column: 'right',
     summary:
-      'Measurable ribcage symmetry and stronger spinal endurance through 3D-mapped Schroth-inspired movement coaching.',
-    metrics: ['10 weeks', '12 sessions', 'Balanced gait'],
-    beforeImage:
-      'https://framerusercontent.com/images/EVQjDRkwhFeBNPqZ5DNThCYMo.png?width=2016&height=939',
-    afterImage:
-      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+      'Restored midline spinal posture and balanced scapular symmetry through 3D-mapped chiropractic mobilization and core endurance coaching.',
+    metrics: ['8 weeks', '10 sessions', 'Level shoulders'],
+    beforeImage: '/images/posture-back-before.jpg',
+    afterImage: '/images/posture-back-after.jpg',
+  },
+  {
+    id: 'lumbar-spine-alignment',
+    title: 'Lumbar Spine Alignment',
+    slug: 'spine-chiropractic-care',
+    column: 'left',
+    summary:
+      'Eliminated lower back sway and radiating sciatic tension after 6 weeks of spinal decompression and pelvic stabilization.',
+    metrics: ['6 weeks', '8 sessions', '0/10 pain'],
+    beforeImage: '/images/posture-lumbar-before.jpg',
+    afterImage: '/images/posture-lumbar-after.jpg',
+  },
+  {
+    id: 'sports-mobility-rehab',
+    title: 'Neck & Upper Back Relief',
+    slug: 'sports-injury-recovery',
+    column: 'right',
+    summary:
+      'Restored pain-free overhead reach and cervical rotation for a Tirana marathoner using manual therapy and scapular loading.',
+    metrics: ['5 weeks', '6 sessions', 'Full mobility'],
+    beforeImage: '/images/posture-neck-before.jpg',
+    afterImage: '/images/posture-neck-after.jpg',
   },
 ];
+
+export const SMILE_TRANSFORMATIONS = POSTURE_TRANSFORMATIONS;
 
 export const CLINIC_VIDEOS = [
   {
@@ -453,31 +447,31 @@ export const CLINIC_VIDEOS = [
     description:
       'Step inside our calm, sunlit treatment suites on Rruga Sami Frashëri in Blloku, designed for unhurried one-on-one recovery.',
     poster:
-      'https://framerusercontent.com/images/iOv1mOWbVyEWSILNfs8qo0xVI.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?auto=format&fit=crop&w=1200&q=80',
     videoUrl:
       'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
   },
   {
     id: 'spine-scan',
-    tabLabel: '3D spine scan',
+    tabLabel: '3D posture scan',
     title: 'How our 3D spine & posture scan works',
     duration: '02:10',
     description:
       'Watch how we map spinal alignment, pelvic tilt, and muscle balance in under three minutes without radiation.',
     poster:
-      'https://framerusercontent.com/images/LNILtT70RzAkfoiQtAk925su0w.webp?scale-down-to=1024&width=1254&height=1254',
+      'https://images.unsplash.com/photo-1764314399496-aa49b4e4d127?auto=format&fit=crop&w=1200&q=80',
     videoUrl:
       'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
   },
   {
     id: 'rehab',
-    tabLabel: 'Guided rehab',
+    tabLabel: 'Chiropractic & rehab',
     title: 'One-on-one spine & movement coaching',
     duration: '01:55',
     description:
-      'See how our physiotherapists pair hands-on manual therapy with targeted strength drills you can continue at home.',
+      'See how our physiotherapists and chiropractors pair hands-on adjustments with targeted strength drills you can continue at home.',
     poster:
-      'https://framerusercontent.com/images/f5OBC05UyvrbEKLf4da36WeRc.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=1200&q=80',
     videoUrl:
       'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4',
   },
@@ -488,11 +482,11 @@ export const PATIENT_STORIES = [
     id: 'erjona',
     name: 'Erjona M.',
     since: 'Patient since 2022',
-    treatment: 'Spine & disc rehab',
+    treatment: 'Spine & chiropractic care',
     quote:
       "I'd lived with lower back pain for years. Nobody rushed me, they explained every vertebra on the scan, and I'm finally pain-free.",
     image:
-      'https://framerusercontent.com/images/LLcw2TVilI0Vq4oX1Afq4Ce8bo.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=1000&q=80',
   },
   {
     id: 'besnik',
@@ -502,7 +496,7 @@ export const PATIENT_STORIES = [
     quote:
       'My knee feels stronger than before my injury. Every milestone from week one to running around Liqeni was clear.',
     image:
-      'https://framerusercontent.com/images/NdvnHbfxyNT9cLEVS8STU5ZpRTU.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1564564244660-5d73c057f2d2?auto=format&fit=crop&w=1000&q=80',
   },
   {
     id: 'klea',
@@ -512,7 +506,7 @@ export const PATIENT_STORIES = [
     quote:
       'My daughter actually looks forward to her posture sessions now. Dr. Elira is so patient and encouraging.',
     image:
-      'https://framerusercontent.com/images/jG8e5IXxRorIWAuEWYyXuD3eM8.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?auto=format&fit=crop&w=1000&q=80',
   },
   {
     id: 'dritan',
@@ -522,7 +516,7 @@ export const PATIENT_STORIES = [
     quote:
       'Calm, spotless and always on time in Blloku. My neck stiffness and desk headaches cleared in just four visits.',
     image:
-      'https://framerusercontent.com/images/AvTWlg1ylT0Y2cT1XCIMz55KxKc.webp?scale-down-to=1024&width=1122&height=1402',
+      'https://images.unsplash.com/photo-1600603406200-5b2a104684ac?auto=format&fit=crop&w=1000&q=80',
   },
 ];
 
@@ -553,11 +547,11 @@ export const PRICING_PLANS = [
     savings: 'Saves €185 a year',
     popular: true,
     features: [
-      '2 manual therapy sessions / mo',
+      '2 physio or chiro sessions / mo',
       'Full 3D spine & posture mapping',
       'Custom home mobility app plan',
       '2 acute pain triage visits / yr',
-      '20% off shockwave & dry needling',
+      '20% off ultrasound & release',
     ],
     cta: 'Choose Adult',
   },
@@ -570,9 +564,9 @@ export const PRICING_PLANS = [
     savings: 'Saves €260 a year',
     popular: false,
     features: [
-      '4 physio & rehab sessions / mo',
-      'Surface EMG & 3D spine scans',
-      'Focused shockwave included',
+      '4 physio & chiro sessions / mo',
+      '3D posture & EMG scans',
+      'Therapeutic ultrasound included',
       'Priority same-day acute slots',
       '20% off every other treatment',
     ],
@@ -585,7 +579,7 @@ export const FAQ_ITEMS = [
     category: 'Costs',
     question: 'How much does a first assessment cost?',
     answer:
-      "Your first 60-minute assessment — including a biomechanical exam, 3D spine scan, and hands-on relief — is €35. You'll receive a clear written plan before booking anything else.",
+      "Your first 60-minute assessment — including a biomechanical exam, 3D spine scan, and hands-on physiotherapy or chiropractic relief — is €35. You'll receive a clear written plan before booking anything else.",
     linkLabel: 'See all prices',
     linkHref: '#pricing',
   },
@@ -599,19 +593,19 @@ export const FAQ_ITEMS = [
     category: 'Costs',
     question: 'Can I pay per session without a plan?',
     answer:
-      'Of course. Individual follow-up physiotherapy sessions are transparently priced upfront, with zero hidden fees or surprise add-ons.',
+      'Of course. Individual follow-up physiotherapy and chiropractic sessions are transparently priced upfront, with zero hidden fees or surprise add-ons.',
   },
   {
     category: 'Your visit',
     question: 'What happens at my first visit?',
     answer:
-      'You spend a full 60 minutes one-on-one with your physiotherapist: a relaxed history chat, joint & nerve mobility exam, 3D spine scan, hands-on treatment, and 3 tailored home drills.',
+      'You spend a full 60 minutes one-on-one with your specialist: a relaxed history chat, joint & spinal mobility exam, 3D posture scan, hands-on treatment, and 3 tailored home drills.',
   },
   {
     category: 'Your visit',
     question: 'Do I need a doctor’s referral?',
     answer:
-      'No referral is needed in Albania to see a physiotherapist at Dara Physiotherapy. You can book directly online or by calling +355 4 222 0123.',
+      'No referral is needed in Albania to see a physiotherapist or chiropractor at Dara Physiotherapy. You can book directly online or by calling +355 4 222 0123.',
   },
   {
     category: 'Your visit',
@@ -621,7 +615,7 @@ export const FAQ_ITEMS = [
   },
   {
     category: 'Comfort & care',
-    question: 'I am in acute back pain. Will treatment hurt?',
+    question: 'I am in acute back pain. Will adjustments hurt?',
     answer:
       'Never. We work within your comfort threshold using gentle decompression, graded joint mobilization, and calm breathing. You are always in control.',
   },
