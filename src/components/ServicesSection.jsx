@@ -167,13 +167,7 @@ export default function ServicesSection({ onNavigate }) {
                   className={`services-num-btn tnum ${
                     idx === activeIdx ? 'is-active' : ''
                   }`}
-                  onClick={() => {
-                  if (offset === 0) {
-                    if (onNavigate) onNavigate(`/services/${service.slug}`);
-                  } else {
-                    setActiveIdx(idx);
-                  }
-                }}
+                  onClick={() => setActiveIdx(idx)}
                 >
                   {service.id}
                 </button>

@@ -106,8 +106,8 @@ export default function PostureTransformationsSection({ onNavigate }) {
   );
   const stickyOpacity = useTransform(
     scrollYProgress,
-    [0, 0.16, 0.55, 0.92],
-    [1, 1, 0.55, 0.45]
+    [0, 0.16, 0.48, 0.85],
+    [1, 1, 0.25, 0.18]
   );
   const stickyScale = useTransform(
     scrollYProgress,
