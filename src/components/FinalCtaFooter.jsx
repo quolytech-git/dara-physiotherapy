@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { ArrowUp, ArrowUpRight, Phone, Star } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
-import { ASSETS } from '../data/clinicData.js';
+import { ASSETS, CLINIC_INFO } from '../data/clinicData.js';
 import './FinalCtaFooter.css';
 
 export default function FinalCtaFooter({ onNavigate }) {
@@ -39,9 +39,10 @@ export default function FinalCtaFooter({ onNavigate }) {
               transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
             >
               <img
-                src={ASSETS.toothDesktop}
+                src={ASSETS.spineHero}
                 alt=""
                 className="final-tooth-img"
+                style={{ borderRadius: '24px' }}
                 loading="lazy"
               />
             </motion.div>
@@ -53,12 +54,12 @@ export default function FinalCtaFooter({ onNavigate }) {
 
             <h2 className="editorial-heading final-cta-heading">
               <span className="line-sans">Ready for a calmer</span>
-              <span className="line-serif">kind of dentistry?</span>
+              <span className="line-serif">kind of recovery?</span>
             </h2>
 
             <p className="final-cta-sub">
-              New patients welcome. Most first visits are available within the
-              week.
+              New patients welcome in Tirana. Most first assessments are
+              available within the week.
             </p>
 
             <div className="final-cta-buttons">
@@ -72,9 +73,9 @@ export default function FinalCtaFooter({ onNavigate }) {
                   <ArrowUpRight size={18} />
                 </span>
               </a>
-              <a href="tel:+15550123456" className="btn-pill-outline">
+              <a href={CLINIC_INFO.phoneHref} className="btn-pill-outline">
                 <Phone size={15} />
-                <span>Call (555) 012-3456</span>
+                <span>Call {CLINIC_INFO.phoneDisplay}</span>
               </a>
             </div>
 
@@ -90,8 +91,8 @@ export default function FinalCtaFooter({ onNavigate }) {
                 ))}
               </span>
               <span className="tnum">
-                4.9 from 1,200+ reviews · No referral needed · Same-day
-                emergencies
+                4.9 from 1,200+ reviews · No referral needed · Same-day acute
+                slots
               </span>
             </div>
           </div>
@@ -103,11 +104,13 @@ export default function FinalCtaFooter({ onNavigate }) {
         <div className="container">
           <div className="footer-top-cta">
             <span className="footer-hours-note">
-              Closed now · opens tomorrow at 8:00
+              Tirana studio · open Mon–Sat
             </span>
-            <h3 className="footer-top-title">Brighter smiles, gentler care.</h3>
+            <h3 className="footer-top-title">
+              Stronger movement, gentler recovery.
+            </h3>
             <p className="footer-top-sub">
-              Book a calm first visit. A real person from our front desk
+              Book a calm first assessment. A real person from our front desk
               confirms your time within one working day.
             </p>
             <div className="footer-top-actions">
@@ -121,9 +124,9 @@ export default function FinalCtaFooter({ onNavigate }) {
                   <ArrowUpRight size={18} />
                 </span>
               </a>
-              <a href="tel:+15550123456" className="btn-pill-outline">
+              <a href={CLINIC_INFO.phoneHref} className="btn-pill-outline">
                 <Phone size={15} />
-                <span>Call (555) 012-3456</span>
+                <span>Call {CLINIC_INFO.phoneDisplay}</span>
               </a>
             </div>
           </div>
@@ -136,10 +139,11 @@ export default function FinalCtaFooter({ onNavigate }) {
                   className="footer-brand-name"
                   onClick={(e) => handleLink(e, '/')}
                 >
-                  DentaCure
+                  {CLINIC_INFO.name}
                 </a>
                 <p className="footer-brand-desc">
-                  Calm, modern dentistry for the whole family.
+                  Calm, modern physiotherapy &amp; spine care in Tirana,
+                  Albania.
                 </p>
                 <div className="footer-socials">
                   <a
@@ -199,10 +203,10 @@ export default function FinalCtaFooter({ onNavigate }) {
 
               <div className="footer-col">
                 <span className="footer-col-title">Visit</span>
-                <span>24 Willow Street</span>
-                <span>Brookfield</span>
+                <span>{CLINIC_INFO.addressLine1}</span>
+                <span>{CLINIC_INFO.addressLine2}</span>
                 <a
-                  href="https://maps.google.com/?q=24+Willow+Street+Brookfield"
+                  href={CLINIC_INFO.mapsUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="footer-inline-arrow"
@@ -214,22 +218,22 @@ export default function FinalCtaFooter({ onNavigate }) {
 
               <div className="footer-col">
                 <span className="footer-col-title">Contact</span>
-                <a href="tel:+15550123456" className="tnum">
-                  (555) 012-3456
+                <a href={CLINIC_INFO.phoneHref} className="tnum">
+                  {CLINIC_INFO.phoneDisplay}
                 </a>
-                <a href="mailto:hello@dentacure.com">hello@dentacure.com</a>
+                <a href={`mailto:${CLINIC_INFO.email}`}>{CLINIC_INFO.email}</a>
               </div>
 
               <div className="footer-col">
                 <span className="footer-col-title">Hours</span>
-                <span>Mon – Fri 8:00 – 18:00</span>
-                <span>Saturday 9:00 – 14:00</span>
+                <span>Mon – Fri 8:00 – 19:00</span>
+                <span>Saturday 9:00 – 15:00</span>
                 <span>Sunday Closed</span>
               </div>
             </div>
 
             <div className="footer-legal-bar">
-              <span>© 2026 DentaCure Clinic</span>
+              <span>© 2026 {CLINIC_INFO.name}</span>
               <div className="footer-legal-links">
                 <a href="/privacy" onClick={(e) => handleLink(e, '/privacy')}>
                   Privacy
@@ -256,7 +260,7 @@ export default function FinalCtaFooter({ onNavigate }) {
           </div>
 
           <div className="footer-wordmark-wrap" aria-hidden="true">
-            <span className="footer-wordmark">DENTACURE</span>
+            <span className="footer-wordmark">{CLINIC_INFO.shortWordmark}</span>
           </div>
         </div>
       </footer>

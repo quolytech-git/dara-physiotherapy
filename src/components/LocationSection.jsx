@@ -1,6 +1,6 @@
 import { ArrowUpRight, MapPin, Phone } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
-import { CLINIC_HOURS } from '../data/clinicData.js';
+import { CLINIC_HOURS, CLINIC_INFO } from '../data/clinicData.js';
 import './LocationSection.css';
 
 function getTodayStatus() {
@@ -18,9 +18,9 @@ function getTodayStatus() {
   const hour = now.getHours();
   let isOpen = false;
   if (now.getDay() >= 1 && now.getDay() <= 5) {
-    isOpen = hour >= 8 && hour < 18;
+    isOpen = hour >= 8 && hour < 19;
   } else if (now.getDay() === 6) {
-    isOpen = hour >= 9 && hour < 14;
+    isOpen = hour >= 9 && hour < 15;
   }
   return { todayName, isOpen };
 }
@@ -37,8 +37,8 @@ export default function LocationSection() {
           {/* Left Info & Live Hours */}
           <div className="location-left">
             <h2 className="editorial-heading">
-              <span className="line-sans">24 Willow Street,</span>
-              <span className="line-serif">Brookfield</span>
+              <span className="line-sans">{CLINIC_INFO.addressLine1},</span>
+              <span className="line-serif">{CLINIC_INFO.addressLine2}</span>
             </h2>
 
             <div className="location-highlights">
@@ -48,17 +48,17 @@ export default function LocationSection() {
               </div>
               <div className="location-hl-item">
                 <span className="hl-eyebrow">ACCESS</span>
-                <span className="hl-value">Step-free entrance</span>
+                <span className="hl-value">Step-free ground floor</span>
               </div>
               <div className="location-hl-item">
                 <span className="hl-eyebrow">TRANSIT</span>
-                <span className="hl-value">5 min from Brookfield station</span>
+                <span className="hl-value">3 min from Liqeni Artificial</span>
               </div>
             </div>
 
             <div className="location-actions">
               <a
-                href="https://maps.google.com/?q=24+Willow+Street+Brookfield"
+                href={CLINIC_INFO.mapsUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-primary-box"
@@ -68,9 +68,9 @@ export default function LocationSection() {
                   <ArrowUpRight size={18} />
                 </span>
               </a>
-              <a href="tel:+15550123456" className="btn-pill-outline">
+              <a href={CLINIC_INFO.phoneHref} className="btn-pill-outline">
                 <Phone size={15} />
-                <span>(555) 012-3456</span>
+                <span>{CLINIC_INFO.phoneDisplay}</span>
               </a>
             </div>
 
@@ -109,11 +109,11 @@ export default function LocationSection() {
           {/* Right Embedded Map with Floating Overlay */}
           <div className="location-map-card">
             <iframe
-              title="DentaCure Clinic Map"
+              title="Dara Physiotherapy Tirana Map"
               className="location-map-iframe"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=-87.865%2C41.815%2C-87.835%2C41.835&layer=mapnik&marker=41.825%2C-87.85"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=19.805%2C41.315%2C19.835%2C41.335&layer=mapnik&marker=41.3235%2C19.8185"
             />
 
             <div className="location-map-overlay">
@@ -122,12 +122,14 @@ export default function LocationSection() {
                   <MapPin size={16} />
                 </span>
                 <div>
-                  <strong>DentaCure Clinic</strong>
-                  <span>24 Willow Street, Brookfield</span>
+                  <strong>{CLINIC_INFO.name}</strong>
+                  <span>
+                    {CLINIC_INFO.addressLine1}, {CLINIC_INFO.addressLine2}
+                  </span>
                 </div>
               </div>
               <a
-                href="https://maps.google.com/?q=24+Willow+Street+Brookfield"
+                href={CLINIC_INFO.mapsUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="map-open-link"
