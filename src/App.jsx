@@ -8,6 +8,7 @@ import TechnologySection from './components/TechnologySection.jsx';
 import TeamSection from './components/TeamSection.jsx';
 import FirstVisitSection from './components/FirstVisitSection.jsx';
 import ResultsSection from './components/ResultsSection.jsx';
+import RealSmilesSection from './components/RealSmilesSection.jsx';
 import StoriesSection from './components/StoriesSection.jsx';
 import PricingSection from './components/PricingSection.jsx';
 import FaqSection from './components/FaqSection.jsx';
@@ -92,6 +93,7 @@ export default function App() {
         <TeamSection onNavigate={navigate} />
         <FirstVisitSection onNavigate={navigate} />
         <ResultsSection />
+        <RealSmilesSection onNavigate={navigate} />
         <StoriesSection />
         <PricingSection onNavigate={navigate} />
         <FaqSection />
