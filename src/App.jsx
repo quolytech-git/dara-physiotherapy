@@ -12,6 +12,7 @@ import PricingSection from './components/PricingSection.jsx';
 import FaqSection from './components/FaqSection.jsx';
 import ContactSection from './components/ContactSection.jsx';
 import LocationSection from './components/LocationSection.jsx';
+import FinalCtaFooter from './components/FinalCtaFooter.jsx';
 
 export default function App() {
   return (
@@ -32,6 +33,7 @@ export default function App() {
         <ContactSection />
         <LocationSection />
       </main>
+      <FinalCtaFooter />
     </>
   );
 }
