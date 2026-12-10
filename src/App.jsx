@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import Lenis from 'lenis';
 import { AnimatePresence, motion } from 'framer-motion';
+import LoadingScreen from './components/LoadingScreen.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import AboutSection from './components/AboutSection.jsx';
@@ -152,6 +153,7 @@ export default function App() {
 
   return (
     <>
+      <LoadingScreen />
       <Navbar onNavigate={navigate} />
       <main>
         <AnimatePresence mode="wait">
