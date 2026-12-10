@@ -39,10 +39,40 @@ export default function FinalCtaFooter({ onNavigate }) {
               transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
             >
               <img
-                src={ASSETS.spineHero}
-                alt=""
+                src={ASSETS.footerSkeleton}
+                alt="Anatomical human skeleton physiotherapy posture model"
                 className="final-spine-img"
                 loading="lazy"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '20%', left: '50%' }}
+                aria-hidden="true"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '23%', left: '38%' }}
+                aria-hidden="true"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '23%', left: '62%' }}
+                aria-hidden="true"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '42%', left: '50%' }}
+                aria-hidden="true"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '71%', left: '45.5%' }}
+                aria-hidden="true"
+              />
+              <span
+                className="skeleton-joint-node"
+                style={{ top: '71%', left: '54.5%' }}
+                aria-hidden="true"
               />
             </motion.div>
 

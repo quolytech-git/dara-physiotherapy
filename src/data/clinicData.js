@@ -4,6 +4,7 @@ export const ASSETS = {
   skyMobile:
     'https://framerusercontent.com/images/CEgMS1bsZUfzUYNasy1gJ8dQ8Y.webp?scale-down-to=2048&width=1750&height=3594',
   spineHero: '/images/hero-spine.png',
+  footerSkeleton: '/images/footer-skeleton.png',
 };
 
 export const CLINIC_INFO = {
