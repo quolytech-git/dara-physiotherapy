@@ -1,4 +1,6 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
+import Lenis from 'lenis';
+import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import AboutSection from './components/AboutSection.jsx';
@@ -9,6 +11,7 @@ import TeamSection from './components/TeamSection.jsx';
 import FirstVisitSection from './components/FirstVisitSection.jsx';
 import ResultsSection from './components/ResultsSection.jsx';
 import RealSmilesSection from './components/RealSmilesSection.jsx';
+import VideoSection from './components/VideoSection.jsx';
 import StoriesSection from './components/StoriesSection.jsx';
 import PricingSection from './components/PricingSection.jsx';
 import FaqSection from './components/FaqSection.jsx';
@@ -17,9 +20,12 @@ import LocationSection from './components/LocationSection.jsx';
 import FinalCtaFooter from './components/FinalCtaFooter.jsx';
 import {
   ServicesPage,
+  ServiceDetailPage,
   AboutPage,
   ContactPage,
   TreatmentDetailPage,
+  TeamDetailPage,
+  TransformationDetailPage,
   LegalPage,
 } from './pages/SecondaryPages.jsx';
 
@@ -27,6 +33,30 @@ export default function App() {
   const [path, setPath] = useState(
     () => window.location.pathname + window.location.hash
   );
+  const lenisRef = useRef(null);
+
+  useEffect(() => {
+    const lenis = new Lenis({
+      duration: 1.15,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      touchMultiplier: 1.4,
+    });
+    lenisRef.current = lenis;
+
+    let rafId;
+    function raf(time) {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    }
+    rafId = requestAnimationFrame(raf);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      lenis.destroy();
+      lenisRef.current = null;
+    };
+  }, []);
 
   useEffect(() => {
     const onPopState = () => {
@@ -45,11 +75,15 @@ export default function App() {
       setTimeout(() => {
         const el = document.getElementById(hash);
         if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        } else {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
+          if (lenisRef.current) {
+            lenisRef.current.scrollTo(el, { offset: -20 });
+          } else {
+            el.scrollIntoView({ behavior: 'smooth' });
+          }
         }
-      }, 60);
+      }, 140);
+    } else if (lenisRef.current) {
+      lenisRef.current.scrollTo(0, { immediate: false });
     } else {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -61,6 +95,10 @@ export default function App() {
     if (pathname === '/services') {
       return <ServicesPage onNavigate={navigate} />;
     }
+    if (pathname.startsWith('/services/')) {
+      const slug = pathname.replace('/services/', '');
+      return <ServiceDetailPage slug={slug} onNavigate={navigate} />;
+    }
     if (pathname === '/about') {
       return <AboutPage onNavigate={navigate} />;
     }
@@ -70,6 +108,14 @@ export default function App() {
     if (pathname.startsWith('/treatments/')) {
       const slug = pathname.replace('/treatments/', '');
       return <TreatmentDetailPage slug={slug} onNavigate={navigate} />;
+    }
+    if (pathname.startsWith('/team/')) {
+      const slug = pathname.replace('/team/', '');
+      return <TeamDetailPage slug={slug} onNavigate={navigate} />;
+    }
+    if (pathname.startsWith('/transformations/')) {
+      const id = pathname.replace('/transformations/', '');
+      return <TransformationDetailPage id={id} onNavigate={navigate} />;
     }
     if (pathname === '/privacy') {
       return <LegalPage title="Privacy Policy" onNavigate={navigate} />;
@@ -94,6 +140,7 @@ export default function App() {
         <FirstVisitSection onNavigate={navigate} />
         <ResultsSection />
         <RealSmilesSection onNavigate={navigate} />
+        <VideoSection onNavigate={navigate} />
         <StoriesSection />
         <PricingSection onNavigate={navigate} />
         <FaqSection />
@@ -106,7 +153,19 @@ export default function App() {
   return (
     <>
       <Navbar onNavigate={navigate} />
-      <main>{renderPage()}</main>
+      <main>
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={pathname}
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {renderPage()}
+          </motion.div>
+        </AnimatePresence>
+      </main>
       <FinalCtaFooter onNavigate={navigate} />
     </>
   );
