@@ -5,6 +5,7 @@ import TreatmentsSection from './components/TreatmentsSection.jsx';
 import ServicesSection from './components/ServicesSection.jsx';
 import TechnologySection from './components/TechnologySection.jsx';
 import TeamSection from './components/TeamSection.jsx';
+import FirstVisitSection from './components/FirstVisitSection.jsx';
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
         <ServicesSection />
         <TechnologySection />
         <TeamSection />
+        <FirstVisitSection />
       </main>
     </>
   );
