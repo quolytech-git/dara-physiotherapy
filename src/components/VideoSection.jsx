@@ -1,6 +1,6 @@
-import { useState, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from 'lucide-react';
+import { ArrowUpRight, Pause, Play, Sparkles } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
 import { CLINIC_VIDEOS } from '../data/clinicData.js';
 import './VideoSection.css';
@@ -8,31 +8,32 @@ import './VideoSection.css';
 export default function VideoSection({ onNavigate }) {
   const [activeIdx, setActiveIdx] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(true);
-  const videoRef = useRef(null);
+  const [progress, setProgress] = useState(0);
 
   const active = CLINIC_VIDEOS[activeIdx];
 
-  const handleTogglePlay = () => {
-    if (!videoRef.current) return;
-    if (videoRef.current.paused) {
-      videoRef.current.play().catch(() => {});
-      setIsPlaying(true);
-    } else {
-      videoRef.current.pause();
-      setIsPlaying(false);
-    }
-  };
+  useEffect(() => {
+    if (!isPlaying) return undefined;
+    const interval = setInterval(() => {
+      setProgress((prev) => {
+        if (prev >= 100) {
+          setActiveIdx((i) => (i + 1) % CLINIC_VIDEOS.length);
+          return 0;
+        }
+        return prev + 1.25;
+      });
+    }, 100);
+    return () => clearInterval(interval);
+  }, [isPlaying]);
 
-  const handleToggleMute = () => {
-    if (!videoRef.current) return;
-    videoRef.current.muted = !videoRef.current.muted;
-    setIsMuted(videoRef.current.muted);
+  const handleTogglePlay = () => {
+    setIsPlaying((prev) => !prev);
   };
 
   const handleSelectTab = (idx) => {
     setActiveIdx(idx);
-    setIsPlaying(false);
+    setProgress(0);
+    setIsPlaying(true);
   };
 
   const handleLink = (e, href) => {
@@ -59,44 +60,73 @@ export default function VideoSection({ onNavigate }) {
         </div>
 
         <div className="video-stage-card">
-          <div className="video-player-wrap">
-            <video
-              key={active.id}
-              ref={videoRef}
-              src={active.videoUrl}
-              poster={active.poster}
-              muted={isMuted}
-              playsInline
-              loop
-              onPlay={() => setIsPlaying(true)}
-              onPause={() => setIsPlaying(false)}
-              className="video-element"
-            />
+          <div
+            className="video-player-wrap"
+            onClick={handleTogglePlay}
+            role="button"
+            tabIndex={0}
+            aria-label={isPlaying ? 'Pause clinic reel' : 'Play clinic reel'}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleTogglePlay();
+              }
+            }}
+          >
+            {CLINIC_VIDEOS.map((clip, idx) => {
+              const isCurrent = idx === activeIdx;
+              return (
+                <motion.img
+                  key={clip.id}
+                  src={clip.poster}
+                  alt={clip.title}
+                  className="video-element"
+                  initial={false}
+                  animate={{
+                    opacity: isCurrent ? 1 : 0,
+                    scale: isCurrent && isPlaying ? 1.07 : 1,
+                  }}
+                  transition={{
+                    opacity: { duration: 0.45 },
+                    scale: { duration: 8, ease: 'linear' },
+                  }}
+                />
+              );
+            })}
 
-            <div className="video-overlay-controls">
+            <div className="video-scrim" aria-hidden="true" />
+
+            {/* Top Live Reel Indicator */}
+            <div className="video-top-badge">
+              <Sparkles size={13} />
+              <span>{isPlaying ? 'Playing studio reel' : 'Studio reel'}</span>
+            </div>
+
+            {/* Progress Bar */}
+            <div className="video-reel-progress-track" aria-hidden="true">
+              <div
+                className="video-reel-progress-fill"
+                style={{ width: `${progress}%` }}
+              />
+            </div>
+
+            <div
+              className="video-overlay-controls"
+              onClick={(e) => e.stopPropagation()}
+            >
               <button
                 type="button"
                 className="video-play-btn"
                 onClick={handleTogglePlay}
-                aria-label={isPlaying ? 'Pause video' : 'Play video'}
+                aria-label={isPlaying ? 'Pause clip' : 'Play clip'}
               >
                 {isPlaying ? <Pause size={18} /> : <Play size={18} />}
                 <span>{isPlaying ? 'Pause' : 'Play clip'}</span>
               </button>
 
-              <div className="video-right-controls">
-                <span className="video-duration-pill tnum">
-                  {active.duration}
-                </span>
-                <button
-                  type="button"
-                  className="video-mute-btn"
-                  onClick={handleToggleMute}
-                  aria-label={isMuted ? 'Unmute video' : 'Mute video'}
-                >
-                  {isMuted ? <VolumeX size={16} /> : <Volume2 size={16} />}
-                </button>
-              </div>
+              <span className="video-duration-pill tnum">
+                {active.duration}
+              </span>
             </div>
           </div>
 

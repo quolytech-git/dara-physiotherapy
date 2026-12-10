@@ -48,18 +48,21 @@ export default function TechnologySection() {
 
         <div className="tech-stage">
           <div className="tech-visual-box">
-            <AnimatePresence mode="wait">
+            {TECHNOLOGY_ITEMS.map((item, idx) => (
               <motion.img
-                key={active.id}
-                src={active.image}
-                alt={active.title}
+                key={item.id}
+                src={item.image}
+                alt={item.title}
                 className="tech-visual-img"
-                initial={{ opacity: 0, scale: 0.96 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.98 }}
-                transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                initial={false}
+                animate={{
+                  opacity: idx === activeIdx ? 1 : 0,
+                  scale: idx === activeIdx ? 1 : 0.97,
+                }}
+                transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                style={{ pointerEvents: idx === activeIdx ? 'auto' : 'none' }}
               />
-            </AnimatePresence>
+            ))}
           </div>
 
           <div className="tech-info-col">

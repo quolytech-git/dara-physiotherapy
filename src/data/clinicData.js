@@ -446,8 +446,6 @@ export const CLINIC_VIDEOS = [
       'Step inside our calm, sunlit treatment suites on Rruga Sami Frashëri in Blloku, designed for unhurried one-on-one recovery.',
     poster:
       'https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?auto=format&fit=crop&w=1200&q=80',
-    videoUrl:
-      'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
   },
   {
     id: 'spine-scan',
@@ -458,8 +456,6 @@ export const CLINIC_VIDEOS = [
       'Watch how we map spinal alignment, pelvic tilt, and muscle balance in under three minutes without radiation.',
     poster:
       'https://images.unsplash.com/photo-1764314399496-aa49b4e4d127?auto=format&fit=crop&w=1200&q=80',
-    videoUrl:
-      'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
   },
   {
     id: 'rehab',
@@ -470,8 +466,6 @@ export const CLINIC_VIDEOS = [
       'See how our physiotherapists and chiropractors pair hands-on adjustments with targeted strength drills you can continue at home.',
     poster:
       'https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=1200&q=80',
-    videoUrl:
-      'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4',
   },
 ];
 
