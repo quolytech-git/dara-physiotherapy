@@ -63,7 +63,7 @@ export default function Hero({ onNavigate }) {
 
       {/* Floating Glossy 3D Spine */}
       <motion.div
-        className="hero-tooth-wrap"
+        className="hero-spine-wrap"
         initial={{ opacity: 0, scale: 0.94, y: 24 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
@@ -71,7 +71,7 @@ export default function Hero({ onNavigate }) {
         <motion.img
           src={ASSETS.spineHero}
           alt="Glossy 3D anatomical spine floating in clouds"
-          className="hero-tooth-img"
+          className="hero-spine-img"
           loading="eager"
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}

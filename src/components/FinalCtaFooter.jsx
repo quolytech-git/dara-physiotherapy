@@ -34,14 +34,14 @@ export default function FinalCtaFooter({ onNavigate }) {
 
           <div className="final-cta-inner">
             <motion.div
-              className="final-tooth-wrap"
+              className="final-spine-wrap"
               animate={{ y: [0, -8, 0] }}
               transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
             >
               <img
                 src={ASSETS.spineHero}
                 alt=""
-                className="final-tooth-img"
+                className="final-spine-img"
                 loading="lazy"
               />
             </motion.div>

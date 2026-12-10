@@ -1,11 +1,11 @@
-.real-smiles-section {
+.posture-transform-section {
   position: relative;
   background-color: var(--bg-page);
   padding-top: clamp(48px, 6vw, 80px);
   padding-bottom: clamp(80px, 10vw, 140px);
 }
 
-.real-smiles-sticky-stage {
+.posture-sticky-stage {
   position: sticky;
   top: 0;
   height: 100vh;
@@ -17,7 +17,7 @@
   pointer-events: none;
 }
 
-.real-smiles-center-copy {
+.posture-center-copy {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -27,12 +27,12 @@
   will-change: filter, opacity, transform;
 }
 
-.real-smiles-center-copy .btn-primary-box {
+.posture-center-copy .btn-primary-box {
   pointer-events: auto;
   margin-top: 4px;
 }
 
-.real-smiles-heading {
+.posture-heading {
   font-family: var(--font-serif);
   font-size: clamp(56px, 8.2vw, 112px);
   font-weight: 400;
@@ -41,11 +41,11 @@
   color: var(--ink-black);
 }
 
-.real-smiles-heading em {
+.posture-heading em {
   font-style: italic;
 }
 
-.real-smiles-sub {
+.posture-sub {
   font-family: var(--font-sans);
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.4em;
@@ -53,36 +53,36 @@
   max-width: 446px;
 }
 
-.real-smiles-cards-container {
+.posture-cards-container {
   position: relative;
   z-index: 3;
   margin-top: -18vh;
 }
 
-.real-smiles-grid {
+.posture-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(32px, 5vw, 80px);
   align-items: start;
 }
 
-.real-smiles-col {
+.posture-col {
   display: flex;
   flex-direction: column;
   gap: clamp(64px, 10vw, 140px);
 }
 
-.real-smiles-col--right {
+.posture-col--right {
   margin-top: clamp(140px, 18vw, 240px);
 }
 
-.real-smile-card {
+.posture-card {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
-.real-smile-media {
+.posture-media {
   position: relative;
   width: 100%;
   aspect-ratio: 550 / 414;
@@ -93,22 +93,46 @@
   user-select: none;
 }
 
-.real-smile-img {
+.posture-img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
   pointer-events: none;
 }
 
-.real-smile-before-clip {
+.posture-before-clip {
   position: absolute;
   inset: 0;
   pointer-events: none;
 }
 
-.real-smile-divider {
+.posture-label {
+  position: absolute;
+  top: 14px;
+  z-index: 2;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: rgba(17, 19, 23, 0.65);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+}
+
+.posture-label--before {
+  left: 14px;
+}
+
+.posture-label--after {
+  right: 14px;
+}
+
+.posture-divider {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -119,7 +143,7 @@
   pointer-events: none;
 }
 
-.real-smile-handle {
+.posture-handle {
   position: absolute;
   top: 78%;
   left: 50%;
@@ -127,7 +151,7 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.34);
+  background-color: rgba(17, 19, 23, 0.45);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1.5px solid rgba(255, 255, 255, 0.85);
@@ -137,7 +161,7 @@
   box-shadow: 0 8px 20px rgba(17, 19, 23, 0.22);
 }
 
-.real-smile-range {
+.posture-range {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -150,7 +174,7 @@
   margin: 0;
 }
 
-.real-smile-title-link {
+.posture-title-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -159,7 +183,7 @@
   transition: opacity 0.2s ease;
 }
 
-.real-smile-title-link h4 {
+.posture-title-link h4 {
   font-family: var(--font-serif);
   font-size: clamp(28px, 3vw, 40px);
   font-weight: 400;
@@ -168,36 +192,36 @@
   text-transform: capitalize;
 }
 
-.real-smile-link-arrow {
+.posture-link-arrow {
   opacity: 0;
   transform: translate(-4px, 4px);
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-.real-smile-title-link:hover .real-smile-link-arrow {
+.posture-title-link:hover .posture-link-arrow {
   opacity: 1;
   transform: translate(0, 0);
 }
 
 @media (max-width: 767px) {
-  .real-smiles-cards-container {
+  .posture-cards-container {
     margin-top: -12vh;
   }
 
-  .real-smiles-grid {
+  .posture-grid {
     grid-template-columns: 1fr;
     gap: 48px;
   }
 
-  .real-smiles-col {
+  .posture-col {
     gap: 48px;
   }
 
-  .real-smiles-col--right {
+  .posture-col--right {
     margin-top: 0;
   }
 
-  .real-smile-media {
+  .posture-media {
     height: 340px;
     aspect-ratio: auto;
   }

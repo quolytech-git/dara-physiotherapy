@@ -46,13 +46,13 @@
   padding-top: 12px;
 }
 
-.final-tooth-wrap {
+.final-spine-wrap {
   display: flex;
   justify-content: center;
   margin-bottom: 4px;
 }
 
-.final-tooth-img {
+.final-spine-img {
   width: auto;
   height: min(220px, 30vh);
   object-fit: contain;

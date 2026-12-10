@@ -4,8 +4,8 @@ import { ArrowLeft, ArrowUpRight, Check, Star } from 'lucide-react';
 import SectionBar from '../components/SectionBar.jsx';
 import {
   CLINIC_INFO,
+  POSTURE_TRANSFORMATIONS,
   SERVICES,
-  SMILE_TRANSFORMATIONS,
   TEAM_MEMBERS,
   TREATMENTS,
 } from '../data/clinicData.js';
@@ -342,7 +342,8 @@ export function TeamDetailPage({ slug, onNavigate }) {
 
 export function TransformationDetailPage({ id, onNavigate }) {
   const item =
-    SMILE_TRANSFORMATIONS.find((t) => t.id === id) || SMILE_TRANSFORMATIONS[0];
+    POSTURE_TRANSFORMATIONS.find((t) => t.id === id) ||
+    POSTURE_TRANSFORMATIONS[0];
   const [pos, setPos] = useState(50);
 
   return (
@@ -353,7 +354,7 @@ export function TransformationDetailPage({ id, onNavigate }) {
 
         <div className="treatment-detail-grid">
           <motion.div
-            className="real-smile-media"
+            className="posture-media"
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5 }}
@@ -361,20 +362,20 @@ export function TransformationDetailPage({ id, onNavigate }) {
             <img
               src={item.afterImage}
               alt={`${item.title} after`}
-              className="real-smile-img"
+              className="posture-img"
             />
             <div
-              className="real-smile-before-clip"
+              className="posture-before-clip"
               style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}
             >
               <img
                 src={item.beforeImage}
                 alt={`${item.title} before`}
-                className="real-smile-img"
+                className="posture-img"
               />
             </div>
             <div
-              className="real-smile-divider"
+              className="posture-divider"
               style={{ left: `${pos}%` }}
               aria-hidden="true"
             />
@@ -385,7 +386,7 @@ export function TransformationDetailPage({ id, onNavigate }) {
               value={pos}
               onChange={(e) => setPos(Number(e.target.value))}
               aria-label={`Compare before and after for ${item.title}`}
-              className="real-smile-range"
+              className="posture-range"
             />
           </motion.div>
 

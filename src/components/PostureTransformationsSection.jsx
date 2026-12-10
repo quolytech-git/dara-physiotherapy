@@ -1,8 +1,8 @@
 import { useState, useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
-import { SMILE_TRANSFORMATIONS } from '../data/clinicData.js';
-import './RealSmilesSection.css';
+import { POSTURE_TRANSFORMATIONS } from '../data/clinicData.js';
+import './PostureTransformationsSection.css';
 
 function SliderSpineIcon() {
   return (
@@ -21,7 +21,7 @@ function SliderSpineIcon() {
   );
 }
 
-function SmileCompareCard({ item, onNavigate }) {
+function PostureCompareCard({ item, onNavigate }) {
   const [position, setPosition] = useState(50);
 
   const handleLink = (e) => {
@@ -32,36 +32,39 @@ function SmileCompareCard({ item, onNavigate }) {
   };
 
   return (
-    <article className="real-smile-card">
-      <div className="real-smile-media">
+    <article className="posture-card">
+      <div className="posture-media">
         <img
           src={item.afterImage}
           alt={`${item.title} after`}
-          className="real-smile-img"
+          className="posture-img"
           draggable={false}
           loading="lazy"
         />
 
         <div
-          className="real-smile-before-clip"
+          className="posture-before-clip"
           style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
         >
           <img
             src={item.beforeImage}
             alt={`${item.title} before`}
-            className="real-smile-img"
+            className="posture-img"
             draggable={false}
             loading="lazy"
           />
         </div>
 
-        {/* Vertical divider line & tooth handle */}
+        <span className="posture-label posture-label--before">BEFORE</span>
+        <span className="posture-label posture-label--after">AFTER</span>
+
+        {/* Vertical divider line & spine handle */}
         <div
-          className="real-smile-divider"
+          className="posture-divider"
           style={{ left: `${position}%` }}
           aria-hidden="true"
         >
-          <div className="real-smile-handle">
+          <div className="posture-handle">
             <SliderSpineIcon />
           </div>
         </div>
@@ -73,23 +76,23 @@ function SmileCompareCard({ item, onNavigate }) {
           value={position}
           onChange={(e) => setPosition(Number(e.target.value))}
           aria-label={`Compare before and after for ${item.title}`}
-          className="real-smile-range"
+          className="posture-range"
         />
       </div>
 
       <a
         href={`/transformations/${item.id}`}
         onClick={handleLink}
-        className="real-smile-title-link"
+        className="posture-title-link"
       >
         <h4>{item.title}</h4>
-        <ArrowUpRight size={18} className="real-smile-link-arrow" />
+        <ArrowUpRight size={18} className="posture-link-arrow" />
       </a>
     </article>
   );
 }
 
-export default function RealSmilesSection({ onNavigate }) {
+export default function PostureTransformationsSection({ onNavigate }) {
   const sectionRef = useRef(null);
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -112,8 +115,8 @@ export default function RealSmilesSection({ onNavigate }) {
     [1, 1, 0.96]
   );
 
-  const leftCards = SMILE_TRANSFORMATIONS.filter((c) => c.column === 'left');
-  const rightCards = SMILE_TRANSFORMATIONS.filter((c) => c.column === 'right');
+  const leftCards = POSTURE_TRANSFORMATIONS.filter((c) => c.column === 'left');
+  const rightCards = POSTURE_TRANSFORMATIONS.filter((c) => c.column === 'right');
 
   const handleCta = (e) => {
     if (onNavigate) {
@@ -124,14 +127,14 @@ export default function RealSmilesSection({ onNavigate }) {
 
   return (
     <section
-      className="real-smiles-section"
+      className="posture-transform-section"
       id="transformations"
       ref={sectionRef}
     >
       {/* Sticky Center Heading Block (blurs behind scrolling cards) */}
-      <div className="real-smiles-sticky-stage">
+      <div className="posture-sticky-stage">
         <motion.div
-          className="real-smiles-center-copy"
+          className="posture-center-copy"
           style={{
             filter: blurFilter,
             opacity: stickyOpacity,
@@ -145,14 +148,14 @@ export default function RealSmilesSection({ onNavigate }) {
             <span>Transformations</span>
           </span>
 
-          <h2 className="real-smiles-heading">
+          <h2 className="posture-heading">
             <span>Pain-Free </span>
             <em>Movement</em>
           </h2>
 
-          <p className="real-smiles-sub">
-            No filters. No rushing. Just measurable posture and mobility gains
-            from patients across Tirana.
+          <p className="posture-sub">
+            No filters. No rushing. Just measurable posture and spinal
+            alignment gains from patients across Tirana.
           </p>
 
           <a
@@ -160,7 +163,7 @@ export default function RealSmilesSection({ onNavigate }) {
             className="btn-primary-box"
             onClick={handleCta}
           >
-            <span>Book a consultation</span>
+            <span>Book an assessment</span>
             <span className="arrow-box">
               <ArrowUpRight size={18} />
             </span>
@@ -169,11 +172,11 @@ export default function RealSmilesSection({ onNavigate }) {
       </div>
 
       {/* Staggered 2-Column Cards Scrolling Over Sticky Center */}
-      <div className="container real-smiles-cards-container">
-        <div className="real-smiles-grid">
-          <div className="real-smiles-col real-smiles-col--left">
+      <div className="container posture-cards-container">
+        <div className="posture-grid">
+          <div className="posture-col posture-col--left">
             {leftCards.map((item) => (
-              <SmileCompareCard
+              <PostureCompareCard
                 key={item.id}
                 item={item}
                 onNavigate={onNavigate}
@@ -181,9 +184,9 @@ export default function RealSmilesSection({ onNavigate }) {
             ))}
           </div>
 
-          <div className="real-smiles-col real-smiles-col--right">
+          <div className="posture-col posture-col--right">
             {rightCards.map((item) => (
-              <SmileCompareCard
+              <PostureCompareCard
                 key={item.id}
                 item={item}
                 onNavigate={onNavigate}

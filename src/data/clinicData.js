@@ -436,8 +436,6 @@ export const POSTURE_TRANSFORMATIONS = [
   },
 ];
 
-export const SMILE_TRANSFORMATIONS = POSTURE_TRANSFORMATIONS;
-
 export const CLINIC_VIDEOS = [
   {
     id: 'tour',
