@@ -36,11 +36,11 @@ export default function ServicesSection({ onNavigate }) {
         <div className="services-header-grid">
           <h2 className="editorial-heading">
             <span className="line-sans">Care for every</span>
-            <span className="line-serif">kind of smile.</span>
+            <span className="line-serif">kind of movement.</span>
           </h2>
           <p className="services-intro">
-            From first teeth to anxious adults and late-night toothaches, the
-            same calm team looks after you.
+            From childhood posture to sports injuries and sudden back spasms,
+            the same calm team looks after you.
           </p>
         </div>
       </div>
@@ -94,7 +94,13 @@ export default function ServicesSection({ onNavigate }) {
                   stiffness: 220,
                   damping: 26,
                 }}
-                onClick={() => setActiveIdx(idx)}
+                onClick={() => {
+                  if (offset === 0) {
+                    if (onNavigate) onNavigate(`/services/${service.slug}`);
+                  } else {
+                    setActiveIdx(idx);
+                  }
+                }}
                 aria-label={`${service.id} ${service.title}`}
               >
                 <span className="service-node-badge tnum">{service.id}</span>
@@ -161,7 +167,13 @@ export default function ServicesSection({ onNavigate }) {
                   className={`services-num-btn tnum ${
                     idx === activeIdx ? 'is-active' : ''
                   }`}
-                  onClick={() => setActiveIdx(idx)}
+                  onClick={() => {
+                  if (offset === 0) {
+                    if (onNavigate) onNavigate(`/services/${service.slug}`);
+                  } else {
+                    setActiveIdx(idx);
+                  }
+                }}
                 >
                   {service.id}
                 </button>
@@ -169,11 +181,11 @@ export default function ServicesSection({ onNavigate }) {
             </div>
 
             <a
-              href="/services"
+              href={`/services/${activeService.slug}`}
               className="btn-pill-outline"
-              onClick={(e) => handleLink(e, '/services')}
+              onClick={(e) => handleLink(e, `/services/${activeService.slug}`)}
             >
-              <span>Explore all services</span>
+              <span>View {activeService.title.toLowerCase()}</span>
               <ArrowUpRight size={16} />
             </a>
           </div>

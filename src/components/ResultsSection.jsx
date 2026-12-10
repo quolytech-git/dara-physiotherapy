@@ -42,7 +42,7 @@ export default function ResultsSection() {
 
         <div className="results-header-grid">
           <h2 className="editorial-heading">
-            <span className="line-sans">Real smiles,</span>
+            <span className="line-sans">Real recovery,</span>
             <span className="line-serif">real results.</span>
           </h2>
           <p className="results-intro">

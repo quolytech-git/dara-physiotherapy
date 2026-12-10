@@ -26,7 +26,7 @@ export default function AboutSection() {
   return (
     <section className="section about-section" id="about" ref={containerRef}>
       <div className="container">
-        <SectionBar label="About DentaCure" number="01" />
+        <SectionBar label="About Dara Physio" number="01" />
 
         <div className="about-statement-wrap">
           <p className="about-statement">

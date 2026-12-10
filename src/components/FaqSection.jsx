@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight, MessageCircle, Phone, Plus } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
-import { FAQ_ITEMS } from '../data/clinicData.js';
+import { CLINIC_INFO, FAQ_ITEMS } from '../data/clinicData.js';
 import './FaqSection.css';
 
 const CATEGORIES = ['All', 'Costs', 'Your visit', 'Comfort & care'];
@@ -46,12 +46,12 @@ export default function FaqSection() {
               </div>
               <h3 className="faq-support-title">Still unsure?</h3>
               <div className="faq-support-actions">
-                <a href="tel:+15550123456" className="btn-pill-outline">
+                <a href={CLINIC_INFO.phoneHref} className="btn-pill-outline">
                   <Phone size={15} />
                   <span>Call us</span>
                 </a>
                 <a
-                  href="https://wa.me/15550123456"
+                  href={CLINIC_INFO.whatsappHref}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-pill-outline"

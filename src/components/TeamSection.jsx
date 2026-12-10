@@ -5,7 +5,7 @@ import SectionBar from './SectionBar.jsx';
 import { TEAM_MEMBERS } from '../data/clinicData.js';
 import './TeamSection.css';
 
-const TABS = ['All', 'Family care', 'Specialists'];
+const TABS = ['All', 'Spine & posture', 'Specialists'];
 
 export default function TeamSection({ onNavigate }) {
   const [activeTab, setActiveTab] = useState('All');
@@ -30,7 +30,7 @@ export default function TeamSection({ onNavigate }) {
         <div className="team-header-row">
           <h2 className="editorial-heading">
             <span className="line-sans">The people</span>
-            <span className="line-serif">behind your smile.</span>
+            <span className="line-serif">behind your recovery.</span>
           </h2>
 
           <div className="team-tabs" role="tablist">
@@ -64,8 +64,8 @@ export default function TeamSection({ onNavigate }) {
             <motion.a
               key={member.name}
               layout
-              href="/contact#appointment"
-              onClick={(e) => handleLink(e, '/contact#appointment')}
+              href={`/team/${member.slug}`}
+              onClick={(e) => handleLink(e, `/team/${member.slug}`)}
               className={`team-card ${idx % 2 === 1 ? 'is-staggered' : ''}`}
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}

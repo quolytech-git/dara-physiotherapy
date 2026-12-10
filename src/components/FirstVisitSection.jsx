@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowUpRight, Phone } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
-import { FIRST_VISIT_STEPS } from '../data/clinicData.js';
+import { CLINIC_INFO, FIRST_VISIT_STEPS } from '../data/clinicData.js';
 import './FirstVisitSection.css';
 
 export default function FirstVisitSection({ onNavigate }) {
@@ -35,8 +35,8 @@ export default function FirstVisitSection({ onNavigate }) {
               </h2>
 
               <p className="first-visit-sub">
-                About an hour with your dentist and hygienist. No referral
-                needed, and no pressure to book anything else.
+                About an hour with your physiotherapist. No referral needed, and
+                no pressure to book anything else.
               </p>
 
               <div className="first-visit-mini-stats">
@@ -56,7 +56,7 @@ export default function FirstVisitSection({ onNavigate }) {
 
               <div className="first-visit-price-card">
                 <div className="price-callout-row">
-                  <span className="price-giant tnum">$89</span>
+                  <span className="price-giant tnum">€35</span>
                   <span className="price-all-in">ALL IN</span>
                 </div>
 
@@ -71,15 +71,15 @@ export default function FirstVisitSection({ onNavigate }) {
                       <ArrowUpRight size={18} />
                     </span>
                   </a>
-                  <a href="tel:+15550123456" className="btn-pill-outline">
+                  <a href={CLINIC_INFO.phoneHref} className="btn-pill-outline">
                     <Phone size={15} />
-                    <span>(555) 012-3456</span>
+                    <span>{CLINIC_INFO.phoneDisplay}</span>
                   </a>
                 </div>
 
                 <p className="price-footnote">
-                  *Includes exam, X-rays, 3D scan and a clean. Deep cleaning is
-                  quoted separately if needed.
+                  *Includes biomechanical exam, 3D spine scan and hands-on
+                  therapy. Follow-up sessions are quoted clearly upfront.
                 </p>
               </div>
             </div>

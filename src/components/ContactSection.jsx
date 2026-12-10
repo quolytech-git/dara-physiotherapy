@@ -1,14 +1,15 @@
 import { useState } from 'react';
 import { ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import SectionBar from './SectionBar.jsx';
+import { CLINIC_INFO } from '../data/clinicData.js';
 import './ContactSection.css';
 
 const INTERESTS = [
-  'Check-up',
-  'Whitening',
-  'Implants',
-  'Aligners',
-  'Emergency',
+  'Spine & back',
+  'Sports rehab',
+  'Posture scan',
+  'Dry needling',
+  'Acute pain',
   'Something else',
 ];
 
@@ -18,7 +19,7 @@ export default function ContactSection() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [selectedInterests, setSelectedInterests] = useState(['Check-up']);
+  const [selectedInterests, setSelectedInterests] = useState(['Spine & back']);
   const [callTime, setCallTime] = useState('Morning');
   const [message, setMessage] = useState('');
   const [consent, setConsent] = useState(false);
@@ -43,7 +44,7 @@ export default function ContactSection() {
 
         <h2 className="editorial-heading">
           <span className="line-sans">Let&apos;s talk about</span>
-          <span className="line-serif">your smile.</span>
+          <span className="line-serif">your movement.</span>
         </h2>
 
         <div className="contact-grid">
@@ -55,11 +56,11 @@ export default function ContactSection() {
             </div>
 
             <div className="contact-rows">
-              <a href="tel:+15550123456" className="contact-row">
+              <a href={CLINIC_INFO.phoneHref} className="contact-row">
                 <div>
                   <span className="contact-row-label">Call</span>
                   <strong className="contact-row-value tnum">
-                    (555) 012-3456
+                    {CLINIC_INFO.phoneDisplay}
                   </strong>
                 </div>
                 <span className="circle-arrow circle-arrow--light">
@@ -67,11 +68,11 @@ export default function ContactSection() {
                 </span>
               </a>
 
-              <a href="mailto:hello@dentacure.com" className="contact-row">
+              <a href={`mailto:${CLINIC_INFO.email}`} className="contact-row">
                 <div>
                   <span className="contact-row-label">Email</span>
                   <strong className="contact-row-value">
-                    hello@dentacure.com
+                    {CLINIC_INFO.email}
                   </strong>
                 </div>
                 <span className="circle-arrow circle-arrow--light">
@@ -80,7 +81,7 @@ export default function ContactSection() {
               </a>
 
               <a
-                href="https://wa.me/15550123456"
+                href={CLINIC_INFO.whatsappHref}
                 target="_blank"
                 rel="noreferrer"
                 className="contact-row"
@@ -97,8 +98,8 @@ export default function ContactSection() {
 
             <div className="contact-hours-box">
               <span className="contact-hours-eyebrow">OPENING HOURS</span>
-              <p>Mon – Fri · 8:00 – 18:00</p>
-              <p>Sat · 9:00 – 14:00 · Sun closed</p>
+              <p>Mon – Fri · 8:00 – 19:00</p>
+              <p>Sat · 9:00 – 15:00 · Sun closed</p>
             </div>
           </div>
 
