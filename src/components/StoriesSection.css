@@ -8,8 +8,10 @@
 
 .stories-google-badge {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
+  max-width: 100%;
   padding: 10px 16px;
   border-radius: 999px;
   background-color: var(--surface-light);

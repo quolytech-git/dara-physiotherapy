@@ -215,6 +215,10 @@
   gap: 28px;
 }
 
+.footer-columns > * {
+  min-width: 0;
+}
+
 .footer-col-brand {
   display: flex;
   flex-direction: column;
