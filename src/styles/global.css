@@ -22,7 +22,7 @@ body {
   font-feature-settings: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on;
   font-size: 16px;
   line-height: 1.25em;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {

@@ -204,17 +204,25 @@
 }
 
 @media (max-width: 767px) {
+  .posture-sticky-stage {
+    height: 76svh;
+  }
+
+  .posture-heading {
+    font-size: clamp(44px, 11vw, 56px);
+  }
+
   .posture-cards-container {
-    margin-top: -12vh;
+    margin-top: -8vh;
   }
 
   .posture-grid {
     grid-template-columns: 1fr;
-    gap: 48px;
+    gap: 44px;
   }
 
   .posture-col {
-    gap: 48px;
+    gap: 44px;
   }
 
   .posture-col--right {
@@ -222,7 +230,7 @@
   }
 
   .posture-media {
-    height: 340px;
+    height: 310px;
     aspect-ratio: auto;
   }
 }

@@ -156,6 +156,11 @@
     justify-self: start;
   }
 
+  .results-slider-stage {
+    aspect-ratio: 4 / 3;
+    min-height: 260px;
+  }
+
   .results-cases-grid {
     grid-template-columns: 1fr;
   }

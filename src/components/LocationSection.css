@@ -212,4 +212,9 @@
   .location-highlights {
     grid-template-columns: 1fr;
   }
+
+  .location-actions .btn-primary-box,
+  .location-actions .btn-pill-outline {
+    width: 100%;
+  }
 }

@@ -356,4 +356,20 @@
   .footer-columns {
     grid-template-columns: 1fr;
   }
+
+  .final-spine-img {
+    height: min(260px, 34vh);
+  }
+
+  .final-cta-buttons,
+  .footer-top-actions {
+    width: 100%;
+  }
+
+  .final-cta-buttons .btn-primary-box,
+  .final-cta-buttons .btn-pill-outline,
+  .footer-top-actions .btn-primary-box,
+  .footer-top-actions .btn-pill-outline {
+    width: 100%;
+  }
 }

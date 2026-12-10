@@ -197,4 +197,9 @@
     height: 32px;
     font-size: 12px;
   }
+
+  .price-actions .btn-primary-box,
+  .price-actions .btn-pill-outline {
+    width: 100%;
+  }
 }

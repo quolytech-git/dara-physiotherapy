@@ -200,9 +200,17 @@
 }
 
 @media (max-width: 767px) {
+  .loader-overlay {
+    padding: 18px 18px 24px;
+  }
+
+  .loader-top-bar {
+    padding-bottom: 12px;
+  }
+
   .loader-visual-row {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 12px;
     justify-items: center;
   }
 
@@ -212,8 +220,21 @@
     text-align: center;
   }
 
+  .loader-sans {
+    font-size: clamp(26px, 7.2vw, 34px);
+  }
+
+  .loader-serif {
+    font-size: clamp(30px, 8vw, 38px);
+  }
+
   .loader-obsidian-portal {
-    width: 190px;
-    height: 270px;
+    width: clamp(140px, 38vw, 185px);
+    height: clamp(190px, 29vh, 255px);
+    padding: 18px 14px;
+  }
+
+  .loader-portal-word {
+    font-size: 46px;
   }
 }
