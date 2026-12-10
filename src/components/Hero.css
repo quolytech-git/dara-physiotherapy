@@ -51,7 +51,7 @@
 
 .hero-wordmark {
   font-family: var(--font-sans);
-  font-size: clamp(72px, 12.2vw, 160px);
+  font-size: clamp(92px, 16.5vw, 210px);
   font-weight: 800;
   letter-spacing: -0.075em;
   line-height: 0.78em;
@@ -73,14 +73,27 @@
   justify-content: center;
   align-items: center;
   margin: auto 0;
-  padding: 16px 0;
+  padding: 0;
   pointer-events: none;
 }
 
 .hero-tooth-img {
-  width: min(520px, 76vw);
-  max-height: 54vh;
+  width: min(720px, 88vw);
+  height: min(640px, 64vh);
   object-fit: contain;
+  border-radius: 36px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 64% 68% at 50% 48%,
+    #000000 46%,
+    rgba(0, 0, 0, 0.45) 68%,
+    transparent 94%
+  );
+  mask-image: radial-gradient(
+    ellipse 64% 68% at 50% 48%,
+    #000000 46%,
+    rgba(0, 0, 0, 0.45) 68%,
+    transparent 94%
+  );
   filter: drop-shadow(0 28px 48px rgba(32, 62, 108, 0.16));
 }
 
@@ -172,8 +185,8 @@
   }
 
   .hero-tooth-img {
-    width: min(340px, 86vw);
-    max-height: 40vh;
+    width: min(440px, 94vw);
+    height: min(400px, 46vh);
   }
 
   .hero-content {

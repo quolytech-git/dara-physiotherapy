@@ -50,7 +50,7 @@ export default function Hero({ onNavigate }) {
         <div className="hero-bottom-fade" />
       </div>
 
-      {/* Giant Gradient Wordmark Behind Tooth */}
+      {/* Giant Gradient Wordmark Behind Spine */}
       <motion.div
         className="hero-wordmark-wrap"
         initial={{ opacity: 0, y: 20 }}
@@ -58,28 +58,24 @@ export default function Hero({ onNavigate }) {
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         aria-hidden="true"
       >
-        <span className="hero-wordmark">DENTACURE</span>
+        <span className="hero-wordmark">DARA</span>
       </motion.div>
 
-      {/* Floating Glossy 3D Tooth */}
+      {/* Floating Glossy 3D Spine */}
       <motion.div
         className="hero-tooth-wrap"
         initial={{ opacity: 0, scale: 0.94, y: 24 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
       >
-        <motion.picture
+        <motion.img
+          src={ASSETS.spineHero}
+          alt="Glossy 3D anatomical spine floating in clouds"
+          className="hero-tooth-img"
+          loading="eager"
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
-        >
-          <source media="(max-width: 767px)" srcSet={ASSETS.toothMobile} />
-          <img
-            src={ASSETS.toothDesktop}
-            alt="Glossy 3D tooth floating in clouds"
-            className="hero-tooth-img"
-            loading="eager"
-          />
-        </motion.picture>
+        />
       </motion.div>
 
       {/* Bottom Content Grid */}
@@ -90,8 +86,8 @@ export default function Hero({ onNavigate }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
         >
-          <span>Brighter smiles.</span>
-          <span>Gentler care.</span>
+          <span>Stronger movement.</span>
+          <span>Gentler recovery.</span>
         </motion.h1>
 
         <motion.div
@@ -101,8 +97,8 @@ export default function Hero({ onNavigate }) {
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.25 }}
         >
           <p className="hero-subtitle">
-            Calm, modern dentistry for the whole family, from first check-ups to
-            complete smile makeovers.
+            Calm, modern physiotherapy in Tirana for the whole family, from
+            spine &amp; disc care to complete sports recovery.
           </p>
 
           <div className="hero-cta-row">
