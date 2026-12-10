@@ -3,7 +3,7 @@ export const ASSETS = {
     'https://framerusercontent.com/images/IBDugYE4MB7XNp4Jlw6kvgtx3k.webp?scale-down-to=2048&width=3072&height=2048',
   skyMobile:
     'https://framerusercontent.com/images/CEgMS1bsZUfzUYNasy1gJ8dQ8Y.webp?scale-down-to=2048&width=1750&height=3594',
-  spineHero: '/images/hero-spine.jpg',
+  spineHero: '/images/hero-spine.png',
 };
 
 export const CLINIC_INFO = {

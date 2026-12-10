@@ -47,15 +47,16 @@
 }
 
 .final-tooth-wrap {
-  width: min(220px, 50vw);
+  display: flex;
+  justify-content: center;
   margin-bottom: 4px;
 }
 
 .final-tooth-img {
-  width: 100%;
-  height: auto;
+  width: auto;
+  height: min(220px, 30vh);
   object-fit: contain;
-  filter: drop-shadow(0 20px 36px rgba(32, 62, 108, 0.16));
+  filter: drop-shadow(0 20px 36px rgba(32, 62, 108, 0.22));
 }
 
 .final-next-pill {

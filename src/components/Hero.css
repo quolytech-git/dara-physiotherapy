@@ -78,23 +78,11 @@
 }
 
 .hero-tooth-img {
-  width: min(720px, 88vw);
-  height: min(640px, 64vh);
+  width: auto;
+  height: min(580px, 62vh);
+  max-width: 82vw;
   object-fit: contain;
-  border-radius: 36px;
-  -webkit-mask-image: radial-gradient(
-    ellipse 64% 68% at 50% 48%,
-    #000000 46%,
-    rgba(0, 0, 0, 0.45) 68%,
-    transparent 94%
-  );
-  mask-image: radial-gradient(
-    ellipse 64% 68% at 50% 48%,
-    #000000 46%,
-    rgba(0, 0, 0, 0.45) 68%,
-    transparent 94%
-  );
-  filter: drop-shadow(0 28px 48px rgba(32, 62, 108, 0.16));
+  filter: drop-shadow(0 24px 44px rgba(32, 62, 108, 0.22));
 }
 
 .hero-content {
@@ -185,8 +173,9 @@
   }
 
   .hero-tooth-img {
-    width: min(440px, 94vw);
-    height: min(400px, 46vh);
+    width: auto;
+    height: min(400px, 48vh);
+    max-width: 70vw;
   }
 
   .hero-content {

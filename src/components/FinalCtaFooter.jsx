@@ -42,7 +42,6 @@ export default function FinalCtaFooter({ onNavigate }) {
                 src={ASSETS.spineHero}
                 alt=""
                 className="final-tooth-img"
-                style={{ borderRadius: '24px' }}
                 loading="lazy"
               />
             </motion.div>
