@@ -338,6 +338,49 @@ export const RESULTS_CASES = [
   },
 ];
 
+export const SMILE_TRANSFORMATIONS = [
+  {
+    id: 'tooth-restoration',
+    title: 'Tooth Restoration',
+    slug: 'fillings-crowns',
+    column: 'left',
+    beforeImage:
+      'https://framerusercontent.com/images/1RlTPp5BiN4IYEi5kKAdRz5oA.png?width=2016&height=939',
+    afterImage:
+      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+  },
+  {
+    id: 'single-tooth-implant',
+    title: 'Single Tooth Implant',
+    slug: 'dental-implants',
+    column: 'right',
+    beforeImage:
+      'https://framerusercontent.com/images/ir15VAhHnqXnzlJRSxec8h4JTFw.png?width=2016&height=939',
+    afterImage:
+      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+  },
+  {
+    id: 'porcelain-veneers',
+    title: 'Porcelain Veneers',
+    slug: 'teeth-whitening',
+    column: 'left',
+    beforeImage:
+      'https://framerusercontent.com/images/ETxWtz93wqUgcpZTt8AefYtqChY.png?width=2016&height=939',
+    afterImage:
+      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+  },
+  {
+    id: 'clear-aligner-therapy',
+    title: 'Clear Aligner Therapy',
+    slug: 'clear-aligners',
+    column: 'right',
+    beforeImage:
+      'https://framerusercontent.com/images/EVQjDRkwhFeBNPqZ5DNThCYMo.png?width=2016&height=939',
+    afterImage:
+      'https://framerusercontent.com/images/HaJj3cS3JqvSS43KPkyHqhL4g.png?width=2016&height=939',
+  },
+];
+
 export const PATIENT_STORIES = [
   {
     id: 'aisha',
