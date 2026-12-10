@@ -198,7 +198,18 @@
   .treatments-mobile-stack {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 18px;
+  }
+
+  .treatments-mobile-dial-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 8px 0 12px;
+  }
+
+  .treatments-dial-ring--mobile {
+    width: min(300px, 84vw);
+    padding: 34px;
   }
 
   .treatment-mobile-card {
@@ -208,6 +219,11 @@
     border: 1px solid var(--border-hairline);
     background-color: var(--surface-light);
     overflow: hidden;
+    transition: border-color 0.2s ease;
+  }
+
+  .treatment-mobile-card.is-active {
+    border-color: var(--ink-black);
   }
 
   .treatment-mobile-img-box {
