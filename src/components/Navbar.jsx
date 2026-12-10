@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import './Navbar.css';
 
-function ToothLogo() {
+function SpineLogo() {
   return (
     <svg
       width="16"
@@ -12,10 +12,10 @@ function ToothLogo() {
       fill="none"
       aria-hidden="true"
     >
-      <path
-        d="M7.5 3.5C5.2 3.5 3.5 5.4 3.5 8.1C3.5 11.4 5.1 13.7 5.8 16.9C6.2 18.8 6.8 20.5 8.1 20.5C9.3 20.5 9.8 18.7 10.4 16.8C10.8 15.5 11.3 14.8 12 14.8C12.7 14.8 13.2 15.5 13.6 16.8C14.2 18.7 14.7 20.5 15.9 20.5C17.2 20.5 17.8 18.8 18.2 16.9C18.9 13.7 20.5 11.4 20.5 8.1C20.5 5.4 18.8 3.5 16.5 3.5C14.8 3.5 13.6 4.4 12 4.4C10.4 4.4 9.2 3.5 7.5 3.5Z"
-        fill="currentColor"
-      />
+      <rect x="7" y="3" width="10" height="3.2" rx="1.6" fill="currentColor" />
+      <rect x="6" y="7.8" width="12" height="3.2" rx="1.6" fill="currentColor" />
+      <rect x="6.5" y="12.6" width="11" height="3.2" rx="1.6" fill="currentColor" />
+      <rect x="8" y="17.4" width="8" height="3.2" rx="1.6" fill="currentColor" />
     </svg>
   );
 }
@@ -46,9 +46,9 @@ export default function Navbar({ onNavigate }) {
           onClick={(e) => handleNavClick(e, '/')}
         >
           <span className="navbar-logo-badge">
-            <ToothLogo />
+            <SpineLogo />
           </span>
-          <span className="navbar-brand-text">DentaCure</span>
+          <span className="navbar-brand-text">Dara Physio</span>
         </a>
 
         {/* Desktop expandable links */}
