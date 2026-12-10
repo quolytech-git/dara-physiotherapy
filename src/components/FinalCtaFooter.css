@@ -79,8 +79,12 @@
 
 .final-cta-sub {
   font-size: 16px;
-  color: var(--ink-secondary);
+  color: var(--ink-primary);
   max-width: 440px;
+  padding: 6px 14px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(8px);
 }
 
 .final-cta-buttons {
@@ -99,7 +103,11 @@
   align-items: center;
   gap: 8px;
   font-size: 13.5px;
-  color: var(--ink-secondary);
+  color: var(--ink-primary);
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(8px);
   margin-top: 4px;
 }
 
@@ -143,8 +151,12 @@
 .footer-top-sub {
   font-size: 15.5px;
   line-height: 1.4em;
-  color: var(--ink-secondary);
-  max-width: 460px;
+  color: var(--ink-primary);
+  max-width: 480px;
+  padding: 8px 16px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
 }
 
 .footer-top-actions {

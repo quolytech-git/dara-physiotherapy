@@ -42,7 +42,7 @@ export default function FirstVisitSection({ onNavigate }) {
               <div className="first-visit-mini-stats">
                 <div className="mini-stat">
                   <strong>60 min</strong>
-                  <span>in the chair</span>
+                  <span>one-on-one</span>
                 </div>
                 <div className="mini-stat">
                   <strong>No referral</strong>

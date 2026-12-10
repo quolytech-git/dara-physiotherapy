@@ -23,9 +23,9 @@ export default function PricingSection({ onNavigate }) {
             <span className="line-serif">a claim form.</span>
           </h2>
           <p className="pricing-intro">
-            One flat monthly rate covers your check-ups and cleans, and takes
-            20% off everything else. No insurance, no claim forms, no annual
-            limit.
+            One flat monthly rate covers your routine physiotherapy &amp;
+            chiropractic sessions, and takes 20% off extra treatments. No
+            claim forms, no annual limit.
           </p>
         </div>
 

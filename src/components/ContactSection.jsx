@@ -136,33 +136,39 @@ export default function ContactSection() {
             ) : (
               <form className="contact-form" onSubmit={handleSubmit}>
                 <div className="form-row-2">
-                  <label className="form-field">
+                  <label className="form-field" htmlFor="contact-name">
                     <span>Full name*</span>
                     <input
+                      id="contact-name"
+                      name="fullName"
                       type="text"
                       required
-                      placeholder="Aisha Mansoor"
+                      placeholder="Erjona Krasniqi"
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                     />
                   </label>
-                  <label className="form-field">
+                  <label className="form-field" htmlFor="contact-phone">
                     <span>Phone*</span>
                     <input
+                      id="contact-phone"
+                      name="phone"
                       type="tel"
                       required
-                      placeholder="(555) 012-3456"
+                      placeholder="+355 4 222 0123"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                     />
                   </label>
                 </div>
 
-                <label className="form-field">
+                <label className="form-field" htmlFor="contact-email">
                   <span>Email</span>
                   <input
+                    id="contact-email"
+                    name="email"
                     type="email"
-                    placeholder="you@example.com"
+                    placeholder="you@daraphysio.al"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                   />
@@ -213,9 +219,11 @@ export default function ContactSection() {
                   </div>
                 </div>
 
-                <label className="form-field">
+                <label className="form-field" htmlFor="contact-message">
                   <span>Message (optional)</span>
                   <textarea
+                    id="contact-message"
+                    name="message"
                     rows={3}
                     placeholder="Anything we should know before we call?"
                     value={message}
@@ -223,8 +231,10 @@ export default function ContactSection() {
                   />
                 </label>
 
-                <label className="form-consent">
+                <label className="form-consent" htmlFor="contact-consent">
                   <input
+                    id="contact-consent"
+                    name="consent"
                     type="checkbox"
                     required
                     checked={consent}

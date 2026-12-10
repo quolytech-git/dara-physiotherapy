@@ -4,8 +4,8 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-top: 110px;
-  padding-bottom: clamp(32px, 5vw, 56px);
+  padding-top: 86px;
+  padding-bottom: clamp(24px, 4vw, 40px);
   overflow: hidden;
 }
 
@@ -39,7 +39,7 @@
 
 .hero-wordmark-wrap {
   position: absolute;
-  top: clamp(96px, 14vh, 148px);
+  top: clamp(78px, 11vh, 118px);
   left: 0;
   right: 0;
   z-index: 1;
@@ -79,7 +79,7 @@
 
 .hero-spine-img {
   width: auto;
-  height: min(580px, 62vh);
+  height: min(490px, 52vh);
   max-width: 82vw;
   object-fit: contain;
   filter: drop-shadow(0 24px 44px rgba(32, 62, 108, 0.22));
