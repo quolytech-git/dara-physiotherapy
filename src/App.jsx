@@ -11,6 +11,7 @@ import StoriesSection from './components/StoriesSection.jsx';
 import PricingSection from './components/PricingSection.jsx';
 import FaqSection from './components/FaqSection.jsx';
 import ContactSection from './components/ContactSection.jsx';
+import LocationSection from './components/LocationSection.jsx';
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
         <PricingSection />
         <FaqSection />
         <ContactSection />
+        <LocationSection />
       </main>
     </>
   );
