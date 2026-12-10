@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import AboutSection from './components/AboutSection.jsx';
+import TreatmentsSection from './components/TreatmentsSection.jsx';
 
 export default function App() {
   return (
@@ -9,6 +10,7 @@ export default function App() {
       <main>
         <Hero />
         <AboutSection />
+        <TreatmentsSection />
       </main>
     </>
   );
