@@ -1,7 +1,12 @@
+import Navbar from './components/Navbar.jsx';
+
 export default function App() {
   return (
-    <main>
-      <h1>DentaCure Clinic</h1>
-    </main>
+    <>
+      <Navbar />
+      <main>
+        <div style={{ paddingTop: 120, textAlign: 'center' }}>DentaCure Clinic</div>
+      </main>
+    </>
   );
 }
