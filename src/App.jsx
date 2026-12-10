@@ -34,16 +34,24 @@ export default function App() {
   const [path, setPath] = useState(
     () => window.location.pathname + window.location.hash
   );
+  const [introDone, setIntroDone] = useState(false);
   const lenisRef = useRef(null);
 
   useEffect(() => {
     const lenis = new Lenis({
-      duration: 1.15,
+      duration: 1.1,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
-      touchMultiplier: 1.4,
+      touchMultiplier: 1.2,
+      autoResize: true,
     });
     lenisRef.current = lenis;
+
+    const ro = new ResizeObserver(() => {
+      lenis.resize();
+    });
+    ro.observe(document.documentElement);
+    ro.observe(document.body);
 
     let rafId;
     function raf(time) {
@@ -54,9 +62,17 @@ export default function App() {
 
     return () => {
       cancelAnimationFrame(rafId);
+      ro.disconnect();
       lenis.destroy();
       lenisRef.current = null;
     };
+  }, []);
+
+  const handleIntroComplete = useCallback(() => {
+    setIntroDone(true);
+    setTimeout(() => {
+      lenisRef.current?.resize();
+    }, 80);
   }, []);
 
   useEffect(() => {
@@ -132,7 +148,7 @@ export default function App() {
 
     return (
       <>
-        <Hero onNavigate={navigate} />
+        <Hero onNavigate={navigate} ready={introDone} />
         <AboutSection />
         <TreatmentsSection onNavigate={navigate} />
         <ServicesSection onNavigate={navigate} />
@@ -153,16 +169,17 @@ export default function App() {
 
   return (
     <>
-      <LoadingScreen />
+      <LoadingScreen onComplete={handleIntroComplete} />
       <Navbar onNavigate={navigate} />
       <main>
         <AnimatePresence mode="wait">
           <motion.div
             key={pathname}
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            onAnimationComplete={() => lenisRef.current?.resize()}
           >
             {renderPage()}
           </motion.div>

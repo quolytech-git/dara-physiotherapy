@@ -26,7 +26,7 @@ function GoogleGIcon() {
   );
 }
 
-export default function Hero({ onNavigate }) {
+export default function Hero({ onNavigate, ready = true }) {
   const handleLink = (e, href) => {
     if (onNavigate) {
       e.preventDefault();
@@ -53,9 +53,9 @@ export default function Hero({ onNavigate }) {
       {/* Giant Gradient Wordmark Behind Spine */}
       <motion.div
         className="hero-wordmark-wrap"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        initial={{ opacity: 0, y: 24 }}
+        animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+        transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
         aria-hidden="true"
       >
         <span className="hero-wordmark">DARA</span>
@@ -64,9 +64,13 @@ export default function Hero({ onNavigate }) {
       {/* Floating Glossy 3D Spine */}
       <motion.div
         className="hero-spine-wrap"
-        initial={{ opacity: 0, scale: 0.94, y: 24 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
+        initial={{ opacity: 0, scale: 0.92, y: 28 }}
+        animate={
+          ready
+            ? { opacity: 1, scale: 1, y: 0 }
+            : { opacity: 0, scale: 0.92, y: 28 }
+        }
+        transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
       >
         <motion.img
           src={ASSETS.spineHero}
@@ -83,8 +87,8 @@ export default function Hero({ onNavigate }) {
         <motion.h1
           className="hero-title"
           initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
+          animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.14 }}
         >
           <span>Stronger movement.</span>
           <span>Gentler recovery.</span>
@@ -93,8 +97,8 @@ export default function Hero({ onNavigate }) {
         <motion.div
           className="hero-right"
           initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.25 }}
+          animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.22 }}
         >
           <p className="hero-subtitle">
             Calm, modern physiotherapy in Tirana for the whole family, from

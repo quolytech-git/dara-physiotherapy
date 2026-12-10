@@ -7,12 +7,12 @@
 }
 
 html {
-  scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: var(--bg-page);
   color: var(--ink-primary);
   font-family: var(--font-sans);
+  height: auto;
 }
 
 body {
