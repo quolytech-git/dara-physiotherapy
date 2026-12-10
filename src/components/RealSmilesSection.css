@@ -1,0 +1,204 @@
+.real-smiles-section {
+  position: relative;
+  background-color: var(--bg-page);
+  padding-top: clamp(48px, 6vw, 80px);
+  padding-bottom: clamp(80px, 10vw, 140px);
+}
+
+.real-smiles-sticky-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  pointer-events: none;
+}
+
+.real-smiles-center-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  max-width: 520px;
+  will-change: filter, opacity, transform;
+}
+
+.real-smiles-center-copy .btn-primary-box {
+  pointer-events: auto;
+  margin-top: 4px;
+}
+
+.real-smiles-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(56px, 8.2vw, 112px);
+  font-weight: 400;
+  line-height: 0.84em;
+  letter-spacing: -0.03em;
+  color: var(--ink-black);
+}
+
+.real-smiles-heading em {
+  font-style: italic;
+}
+
+.real-smiles-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.4em;
+  color: var(--ink-secondary);
+  max-width: 446px;
+}
+
+.real-smiles-cards-container {
+  position: relative;
+  z-index: 3;
+  margin-top: -18vh;
+}
+
+.real-smiles-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 80px);
+  align-items: start;
+}
+
+.real-smiles-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(64px, 10vw, 140px);
+}
+
+.real-smiles-col--right {
+  margin-top: clamp(140px, 18vw, 240px);
+}
+
+.real-smile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.real-smile-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 550 / 414;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: var(--surface-light);
+  box-shadow: 0 22px 48px -24px rgba(17, 19, 23, 0.22);
+  user-select: none;
+}
+
+.real-smile-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.real-smile-before-clip {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.real-smile-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1.5px;
+  background-color: rgba(255, 255, 255, 0.85);
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.real-smile-handle {
+  position: absolute;
+  top: 78%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.34);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(17, 19, 23, 0.22);
+}
+
+.real-smile-range {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -1px;
+  width: calc(100% + 2px);
+  height: 100%;
+  opacity: 0;
+  z-index: 3;
+  cursor: ew-resize;
+  margin: 0;
+}
+
+.real-smile-title-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  color: var(--ink-primary);
+  transition: opacity 0.2s ease;
+}
+
+.real-smile-title-link h4 {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 400;
+  line-height: 1.1em;
+  letter-spacing: -0.03em;
+  text-transform: capitalize;
+}
+
+.real-smile-link-arrow {
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.real-smile-title-link:hover .real-smile-link-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+@media (max-width: 767px) {
+  .real-smiles-cards-container {
+    margin-top: -12vh;
+  }
+
+  .real-smiles-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .real-smiles-col {
+    gap: 48px;
+  }
+
+  .real-smiles-col--right {
+    margin-top: 0;
+  }
+
+  .real-smile-media {
+    height: 340px;
+    aspect-ratio: auto;
+  }
+}
