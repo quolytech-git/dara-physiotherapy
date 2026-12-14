@@ -8,19 +8,19 @@ export const ASSETS = {
 };
 
 export const CLINIC_INFO = {
-  name: 'Dara Physiotherapy',
-  shortWordmark: 'DARA',
+  name: 'PhysioCore',
+  shortWordmark: 'PHYSIOCORE',
   addressLine1: 'Rruga Sami Frashëri 24',
   addressLine2: 'Tiranë, Albania',
   phoneDisplay: '+355 4 222 0123',
   phoneHref: 'tel:+35542220123',
   whatsappHref: 'https://wa.me/35542220123',
-  email: 'hello@daraphysio.al',
+  email: 'hello@physiocore.al',
   mapsUrl: 'https://maps.google.com/?q=Rruga+Sami+Frasheri+24+Tirana+Albania',
 };
 
 export const ABOUT_STATEMENT =
-  'Dara Physiotherapy is a calm, evidence-led physiotherapy and chiropractic studio in Tirana where hands-on spinal care meets modern rehabilitation. We listen first, map your posture and biomechanics clearly, and guide every recovery step at your pace.';
+  'PhysioCore is a calm, evidence-led physiotherapy and chiropractic studio in Tirana where hands-on spinal care meets modern rehabilitation. We listen first, map your posture and biomechanics clearly, and guide every recovery step at your pace.';
 
 export const ABOUT_STATS = [
   { value: '12+', label: 'Years of clinical care' },
@@ -280,14 +280,14 @@ export const TECHNOLOGY_ITEMS = [
 
 export const TEAM_MEMBERS = [
   {
-    slug: 'dr-dara-krasniqi',
-    name: 'Dr. Dara Krasniqi',
+    slug: 'dr-arta-krasniqi',
+    name: 'Dr. Arta Krasniqi',
     role: 'Lead physiotherapist & chiropractor',
     rating: '4.9',
     reviews: '412 reviews',
     experience: '15 years of care',
     category: 'Spine & posture',
-    bio: 'Founder of Dara Physiotherapy in Tirana. Specializes in complex lumbar disc recovery, chiropractic spine care, and calm, patient-led rehabilitation.',
+    bio: 'Founder of PhysioCore in Tirana. Specializes in complex lumbar disc recovery, chiropractic spine care, and calm, patient-led rehabilitation.',
     education: 'MSc Orthopedic Physiotherapy · University of Medicine, Tirana',
     image:
       'https://images.unsplash.com/photo-1659353888906-adb3e0041693?auto=format&fit=crop&w=1000&q=80',
@@ -441,7 +441,7 @@ export const CLINIC_VIDEOS = [
   {
     id: 'tour',
     tabLabel: 'Clinic tour',
-    title: 'Inside Dara Physiotherapy in Tirana',
+    title: 'Inside PhysioCore in Tirana',
     duration: '01:45',
     description:
       'Step inside our calm, sunlit treatment suites on Rruga Sami Frashëri in Blloku, designed for unhurried one-on-one recovery.',
@@ -598,7 +598,7 @@ export const FAQ_ITEMS = [
     category: 'Your visit',
     question: 'Do I need a doctor’s referral?',
     answer:
-      'No referral is needed in Albania to see a physiotherapist or chiropractor at Dara Physiotherapy. You can book directly online or by calling +355 4 222 0123.',
+      'No referral is needed in Albania to see a physiotherapist or chiropractor at PhysioCore. You can book directly online or by calling +355 4 222 0123.',
   },
   {
     category: 'Your visit',
