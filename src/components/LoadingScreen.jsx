@@ -64,14 +64,14 @@ export default function LoadingScreen({ onComplete }) {
             y: '-100%',
             transition: { duration: 0.78, ease: [0.76, 0, 0.24, 1] },
           }}
-          aria-label="Loading Dara Physiotherapy"
+          aria-label="Loading PhysioCore"
           role="status"
         >
           {/* Top Editorial Bar */}
           <div className="loader-top-bar">
             <span className="loader-eyebrow">
               <span aria-hidden="true">*</span>
-              <span>Dara Physiotherapy</span>
+              <span>PhysioCore</span>
             </span>
             <span className="loader-location-tag">Tiranë, Albania</span>
           </div>
@@ -116,7 +116,7 @@ export default function LoadingScreen({ onComplete }) {
               >
                 <span className="loader-portal-ring" aria-hidden="true" />
                 <span className="loader-portal-word" aria-hidden="true">
-                  DARA
+                  PHYSIO
                 </span>
                 <motion.img
                   src={ASSETS.spineHero}

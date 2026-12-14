@@ -168,7 +168,7 @@ export default function ContactSection() {
                     id="contact-email"
                     name="email"
                     type="email"
-                    placeholder="you@daraphysio.al"
+                    placeholder="you@physiocore.al"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                   />

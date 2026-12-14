@@ -48,7 +48,7 @@ export default function Navbar({ onNavigate }) {
           <span className="navbar-logo-badge">
             <SpineLogo />
           </span>
-          <span className="navbar-brand-text">Dara Physio</span>
+          <span className="navbar-brand-text">PhysioCore</span>
         </a>
 
         {/* Desktop expandable links */}

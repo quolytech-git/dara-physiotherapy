@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Star } from 'lucide-react';
-import { ASSETS } from '../data/clinicData.js';
+import { ASSETS, CLINIC_INFO } from '../data/clinicData.js';
 import './Hero.css';
 
 function GoogleGIcon() {
@@ -58,7 +58,7 @@ export default function Hero({ onNavigate, ready = true }) {
         transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
         aria-hidden="true"
       >
-        <span className="hero-wordmark">DARA</span>
+        <span className="hero-wordmark">{CLINIC_INFO.shortWordmark}</span>
       </motion.div>
 
       {/* Floating Glossy 3D Spine */}

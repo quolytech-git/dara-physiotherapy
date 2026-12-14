@@ -335,11 +335,12 @@
 
 .footer-wordmark {
   font-family: var(--font-sans);
-  font-size: clamp(68px, 16vw, 168px);
+  font-size: clamp(38px, 11.2vw, 148px);
   font-weight: 800;
   letter-spacing: -0.075em;
   line-height: 0.85em;
   padding-bottom: 8px;
+  white-space: nowrap;
   background: linear-gradient(
     0deg,
     rgba(255, 255, 255, 0.25) 15%,

@@ -109,7 +109,7 @@ export default function LocationSection() {
           {/* Right Embedded Map with Floating Overlay */}
           <div className="location-map-card">
             <iframe
-              title="Dara Physiotherapy Tirana Map"
+              title="PhysioCore Tirana Map"
               className="location-map-iframe"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

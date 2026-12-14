@@ -51,7 +51,7 @@
 
 .hero-wordmark {
   font-family: var(--font-sans);
-  font-size: clamp(92px, 16.5vw, 210px);
+  font-size: clamp(48px, 11.2vw, 152px);
   font-weight: 800;
   letter-spacing: -0.075em;
   line-height: 0.78em;
